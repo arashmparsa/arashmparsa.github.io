@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open-source contributions | Arash Parsa</title>
+<meta name="description" content="Merged and under-review open-source fixes by Arash Parsa in research, bioinformatics, machine learning and AI agent code.">
+<link rel="canonical" href="https://arashmparsa.github.io/contributions.html">
+<link rel="stylesheet" href="assets/css/style.css?v=20261018b">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Arash Parsa</a>
+    <nav class="tabs">
+      <a href="index.html">About</a>
+      <a href="publications.html">Publications</a>
+      <a href="projects.html">Projects</a>
+      <a href="notes.html">Notes</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="page-head fade d1">
+    <p class="eyebrow">Open source</p>
+    <h1>Open-source contributions</h1>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 8 merged, 13 under review.</p>
+  </div>
+
+  <section class="section" id="merged" style="border-top:none;">
+    <h2 class="section-title">Merged (8)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48" target="_blank" rel="noopener">intelligence-per-watt</a></h3>
+      <p class="venue">In Hazy Research's <a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48" target="_blank" rel="noopener">intelligence-per-watt</a>, which divides model accuracy by energy or power use, the GPQA loader put the correct answer at option A on every question. On 198 synthetic questions, always answering A scored 100%, which would also inflate the efficiency scores. The options are now shuffled the same way on every run, and always answering A scores 28.3%.
+</p>
+      <span class="status">Merged Nov 30, 2026</span> <a class="repo-link" href="https://github.com/HazyResearch/intelligence-per-watt/pull/48" target="_blank" rel="noopener" aria-label="intelligence-per-watt pull request 48">HazyResearch/intelligence-per-watt#48</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/MultiQC/MultiQC/pull/3767" target="_blank" rel="noopener">MultiQC</a></h3>
+      <p class="venue">In <a href="https://github.com/MultiQC/MultiQC/pull/3767" target="_blank" rel="noopener">MultiQC</a>, which combines quality-control results from bioinformatics tools into one report, the ngsderive module still multiplied by 100 after ngsderive v4 switched from fractions to percentages. Read-length support of 89.63% showed as 8963, and v4 strandedness files crashed the module. It now reads both formats correctly.</p>
+      <span class="status">Merged Nov 30, 2026</span> <a class="repo-link" href="https://github.com/MultiQC/MultiQC/pull/3767" target="_blank" rel="noopener" aria-label="MultiQC pull request 3767">MultiQC/MultiQC#3767</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/csinva/imodels/pull/340" target="_blank" rel="noopener">imodels</a></h3>
+      <p class="venue">In <a href="https://github.com/csinva/imodels/pull/340" target="_blank" rel="noopener">imodels</a>, a Python package for fitting interpretable models such as rule lists and small trees (JOSS 2021), <code>skope_rules.py</code> imported <code>six</code> without declaring it. Once python-dateutil 4.0 dropped <code>six</code>, <code>import imodels</code> failed on a fresh install. It no longer needs <code>six</code>, and a test imports the package with <code>six</code> unavailable.</p>
+      <span class="status">Merged Nov 30, 2026</span> <a class="repo-link" href="https://github.com/csinva/imodels/pull/340" target="_blank" rel="noopener" aria-label="imodels pull request 340">csinva/imodels#340</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/chip-ai-agent/PCBRouteAgent/pull/5" target="_blank" rel="noopener">PCBRouteAgent</a></h3>
+      <p class="venue">In <a href="https://github.com/chip-ai-agent/PCBRouteAgent/pull/5" target="_blank" rel="noopener">PCBRouteAgent</a>, where LLM agents plan PCB routing and KiCad's push-and-shove router lays the tracks, the env loader kept the comments that follow values in <code>.env.example</code>. Uncommenting the template's Anthropic effort setting stopped the provider with "Invalid Anthropic effort", and its <code>PCBWORLD_ROOT</code> line gave a wrong path. Comments after a value are now dropped, and quoted values keep their <code>#</code>.</p>
+      <span class="status">Merged Nov 29, 2026</span> <a class="repo-link" href="https://github.com/chip-ai-agent/PCBRouteAgent/pull/5" target="_blank" rel="noopener" aria-label="PCBRouteAgent pull request 5">chip-ai-agent/PCBRouteAgent#5</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/ForeverBlue816/PhysioWave/pull/4" target="_blank" rel="noopener">PhysioWave</a></h3>
+      <p class="venue">In NTU's <a href="https://github.com/ForeverBlue816/PhysioWave/pull/4" target="_blank" rel="noopener">PhysioWave</a>, wavelet foundation models for EEG, ECG and sEMG (NeurIPS 2025), the package declared Python 3.9 support, but its PyWavelets 1.8 dependency and <code>zip(strict=True)</code> calls need 3.10, so installs on 3.9 failed with an unsatisfiable PyWavelets error rather than a clear version message. It now declares Python 3.10+, matching the lab's own setup docs.</p>
+      <span class="status">Merged Nov 29, 2026</span> <a class="repo-link" href="https://github.com/ForeverBlue816/PhysioWave/pull/4" target="_blank" rel="noopener" aria-label="PhysioWave pull request 4">ForeverBlue816/PhysioWave#4</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a></h3>
+      <p class="venue">In Harvard's <a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a>, a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page.</p>
+      <span class="status">Merged Nov 27, 2026</span> <a class="repo-link" href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener" aria-label="ToolUniverse pull request 911">mims-harvard/ToolUniverse#911</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/ForeverBlue816/PrismQuant/pull/6" target="_blank" rel="noopener">PrismQuant</a></h3>
+      <p class="venue">In <a href="https://github.com/ForeverBlue816/PrismQuant/pull/6" target="_blank" rel="noopener">PrismQuant</a>'s GPTQ quantizer, <code>fasterquant</code> called <code>torch.cuda.synchronize()</code> unconditionally, so quantizing on a CPU-only machine crashed after the math had finished. It now synchronizes only when the weights are on a GPU.</p>
+      <span class="status">Merged Nov 26, 2026</span> <a class="repo-link" href="https://github.com/ForeverBlue816/PrismQuant/pull/6" target="_blank" rel="noopener" aria-label="PrismQuant pull request 6">ForeverBlue816/PrismQuant#6</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/StanfordMIMI/Glyph/pull/2" target="_blank" rel="noopener">Glyph</a></h3>
+      <p class="venue">In Stanford MIMI's <a href="https://github.com/StanfordMIMI/Glyph/pull/2" target="_blank" rel="noopener">Glyph</a>, which learns sparse concepts from foundation-model embeddings of clinical reports, labs and images, report files were decoded with the machine's locale. On Windows that turned UTF-8 symbols such as ×, ± and ≥ into garbage before tokenization, silently shifting the embeddings. Reports and lab JSON are now read as UTF-8.</p>
+      <span class="status">Merged Nov 24, 2026</span> <a class="repo-link" href="https://github.com/StanfordMIMI/Glyph/pull/2" target="_blank" rel="noopener" aria-label="Glyph pull request 2">StanfordMIMI/Glyph#2</a>
+    </div>
+  </section>
+
+  <section class="section" id="under-review">
+    <h2 class="section-title">Under review (13)</h2>
+    <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/hannesill/m4/pull/71" target="_blank" rel="noopener">M4</a></h3>
+      <p class="venue">On Windows, <code>m4 config claude</code> could garble or remove other MCP servers' settings in Claude Desktop, and could report a failure after setup had worked. It now reads and writes the file as UTF-8 and no longer fails when the terminal can't show an emoji.</p>
+      <span class="status">Opened Nov 28, 2026</span> <a class="repo-link" href="https://github.com/hannesill/m4/pull/71" target="_blank" rel="noopener" aria-label="M4 pull request 71">hannesill/m4#71</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener">scikit-fingerprints</a></h3>
+      <p class="venue">The Hotelling T² check for whether a molecule is in a model's applicability domain used the wrong tail of the F distribution. At the default setting, only 9.7% of in-distribution samples counted as in domain. With the fix, 89.1% do.</p>
+      <span class="status">Opened Nov 28, 2026</span> <a class="repo-link" href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener" aria-label="scikit-fingerprints pull request 717">MLCIL/scikit-fingerprints#717</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/recursionpharma/gflownet/pull/157" target="_blank" rel="noopener">gflownet</a></h3>
+      <p class="venue"><code>FlowMatching</code> couldn't be created because it read <code>correct_idempotent</code> before anything had set it. It now reads the setting from the config, and a test creates it with the setting on and off.</p>
+      <span class="status">Opened Nov 27, 2026</span> <a class="repo-link" href="https://github.com/recursionpharma/gflownet/pull/157" target="_blank" rel="noopener" aria-label="gflownet pull request 157">recursionpharma/gflownet#157</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/scverse/PyDESeq2/pull/553" target="_blank" rel="noopener">PyDESeq2</a></h3>
+      <p class="venue">In the <code>greater</code>, <code>less</code> and <code>lessAbs</code> tests, genes whose Wald statistic was clipped to 0 got a p-value of exactly 0.5. The p-value now comes from the unclipped statistic, as in DESeq2. In one small example, it changed from 0.5 to 0.9977, matching R's formula.</p>
+      <span class="status">Opened Nov 27, 2026</span> <a class="repo-link" href="https://github.com/scverse/PyDESeq2/pull/553" target="_blank" rel="noopener" aria-label="PyDESeq2 pull request 553">scverse/PyDESeq2#553</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/EvoScientist/EvoScientist/pull/925" target="_blank" rel="noopener">EvoScientist</a></h3>
+      <p class="venue">One incomplete entry in <code>mcp.yaml</code> could stop the tools from every MCP server from loading. Bad entries are now skipped with a warning, and the other servers still load.</p>
+      <span class="status">Opened Nov 27, 2026</span> <a class="repo-link" href="https://github.com/EvoScientist/EvoScientist/pull/925" target="_blank" rel="noopener" aria-label="EvoScientist pull request 925">EvoScientist/EvoScientist#925</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener">insitro redun</a></h3>
+      <p class="venue">Exceptions whose constructors need several arguments couldn't be loaded for a preview, so the console showed the error as "Unknown". The preview now retries without calling the constructor, and previews that already work are unchanged.</p>
+      <span class="status">Opened Nov 25, 2026</span> <a class="repo-link" href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener" aria-label="insitro redun pull request 139">insitro/redun#139</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/latchbio/latch/pull/631" target="_blank" rel="noopener">Latch</a></h3>
+      <p class="venue"><code>latch test-data upload</code> dropped the account prefix for absolute paths, which caused AccessDenied errors. On Windows, backslashes also put every key outside the allowed prefix. Uploads now stay under the account's prefix.</p>
+      <span class="status">Opened Nov 25, 2026</span> <a class="repo-link" href="https://github.com/latchbio/latch/pull/631" target="_blank" rel="noopener" aria-label="Latch pull request 631">latchbio/latch#631</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/DeepTrackAI/DeepTrack2/pull/541" target="_blank" rel="noopener">DeepTrack2</a></h3>
+      <p class="venue">Cropping an image with channels using only height and width, such as <code>Crop(crop=(10, 12))</code>, raised a shape error. Axes without a crop value are now left uncropped, and axes without a corner value start at 0.</p>
+      <span class="status">Opened Nov 25, 2026</span> <a class="repo-link" href="https://github.com/DeepTrackAI/DeepTrack2/pull/541" target="_blank" rel="noopener" aria-label="DeepTrack2 pull request 541">DeepTrackAI/DeepTrack2#541</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/gersteinlab/MedicalAgentsBench/pull/10" target="_blank" rel="noopener">MedicalAgentsBench</a></h3>
+      <p class="venue">In MedExQA's speech-pathology questions, most answer keys are stored one row late, so a question can be graded against another question's answer. This corrects 79 keys, 38 of them in the hard test set, and only where the expert explanation supports the new key. A script reproduces the audit and lists 7 other mismatches left unchanged.</p>
+      <span class="status">Opened Nov 24, 2026</span> <a class="repo-link" href="https://github.com/gersteinlab/MedicalAgentsBench/pull/10" target="_blank" rel="noopener" aria-label="MedicalAgentsBench pull request 10">gersteinlab/MedicalAgentsBench#10</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/cyber-arena-ai/octagon/pull/4" target="_blank" rel="noopener">CyberArena</a></h3>
+      <p class="venue">When model calls overlapped, the tokens-per-second metric could measure too short a time span and report too high a speed. Calls at 0-100 s and 50-60 s gave 20 tokens/s instead of 10. The span now starts at the earliest call.</p>
+      <span class="status">Opened Nov 24, 2026</span> <a class="repo-link" href="https://github.com/cyber-arena-ai/octagon/pull/4" target="_blank" rel="noopener" aria-label="CyberArena pull request 4">cyber-arena-ai/octagon#4</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/ESPARGOS/pyespargos/pull/17" target="_blank" rel="noopener">ESPARGOS</a></h3>
+      <p class="venue">Adds a helper that places Wi-Fi channel measurements (CSI) in the correct FFT bins for L-LTF, HT20, HT40 and HE20. Putting the HT40 gap in the middle of the grid adds false energy to the channel impulse response.</p>
+      <span class="status">Opened Nov 24, 2026</span> <a class="repo-link" href="https://github.com/ESPARGOS/pyespargos/pull/17" target="_blank" rel="noopener" aria-label="ESPARGOS pull request 17">ESPARGOS/pyespargos#17</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/zou-group/CORAL/pull/2" target="_blank" rel="noopener">CORAL</a></h3>
+      <p class="venue">The package declares Python 3.9 support, but its <code>str | None</code> annotations raised <code>TypeError</code> on import. With the fix, the README Quick Start runs from start to finish on Python 3.9 with a small synthetic dataset.</p>
+      <span class="status">Opened Nov 24, 2026</span> <a class="repo-link" href="https://github.com/zou-group/CORAL/pull/2" target="_blank" rel="noopener" aria-label="CORAL pull request 2">zou-group/CORAL#2</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/guoshaoyang-pku/forking/pull/1" target="_blank" rel="noopener">forking</a></h3>
+      <p class="venue">When the training data didn't divide evenly into batches, leftover chunks moved into the next epoch, so later epochs didn't replay the first. Incomplete batches are now dropped at the end of each epoch. The main config divides evenly and is unchanged.</p>
+      <span class="status">Opened Nov 24, 2026</span> <a class="repo-link" href="https://github.com/guoshaoyang-pku/forking/pull/1" target="_blank" rel="noopener" aria-label="forking pull request 1">guoshaoyang-pku/forking#1</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <span>© 2026 Arash Parsa</span>
+    <span>Built as a static site · hosted on GitHub Pages</span>
+  </div>
+</footer>
+
+</body>
+</html>
