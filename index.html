@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261202a">
+<link rel="stylesheet" href="assets/css/style.css?v=20261202b">
 </head>
 <body>
 
@@ -36,6 +36,10 @@
 </header>
 
 <main class="wrap">
+
+  <!-- 12/2b: animated banner + link buttons, same assets as the GitHub profile -->
+  <div class="gh-banner fade d1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/gh/banner-dark.svg"><img src="assets/img/gh/banner-light.svg" alt="Arash Mehrabi Parsa, ML engineer: LLM agents, RAG and evaluation"></picture></div>
+  <div class="gh-links fade d2"><a href="https://github.com/arashmparsa" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/gh/link-contributions-dark.svg"><img src="assets/img/gh/link-contributions-light.svg" alt="GitHub open-source fixes"></picture></a><a href="https://www.linkedin.com/in/arash-p-33166a108" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/gh/link-linkedin-dark.svg"><img src="assets/img/gh/link-linkedin-light.svg" alt="LinkedIn"></picture></a></div>
 
   <section class="hero">
     <div class="hero-grid">
@@ -147,7 +151,7 @@
 
   <section class="section fade d3">
     <h2 class="section-title">Recent</h2>
-    <ul class="highlights">
+    <ul class="highlights reveal-group">
       <li>
         <span class="when">2026</span>
         <span>Open-source fixes to research codebases: <a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a> (an agent tool returned 4 empty rows instead of 2,965 MedlinePlus genetics pages), <a href="https://github.com/csinva/imodels/pull/340" target="_blank" rel="noopener">imodels</a> (import failed on fresh installs because of an undeclared dependency), <a href="https://github.com/MultiQC/MultiQC/pull/3767" target="_blank" rel="noopener">MultiQC</a> (ngsderive v4 read-length support of 89.63% showed as 8963), <a href="https://github.com/ForeverBlue816/PhysioWave/pull/4" target="_blank" rel="noopener">PhysioWave</a> (installs on Python 3.9 failed with a misleading PyWavelets error), <a href="https://github.com/ForeverBlue816/PrismQuant/pull/6" target="_blank" rel="noopener">PrismQuant</a> (GPTQ quantization crashed on CPU-only machines), <a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48" target="_blank" rel="noopener">intelligence-per-watt</a> (the GPQA loader put the correct answer at option A on every question), <a href="https://github.com/chip-ai-agent/PCBRouteAgent/pull/5" target="_blank" rel="noopener">PCBRouteAgent</a> (comments in the env file crashed the LLM provider) and <a href="https://github.com/StanfordMIMI/Glyph/pull/2" target="_blank" rel="noopener">Glyph</a> (clinical reports garbled into mojibake before embedding on Windows), all merged, with <a href="contributions.html">15+ more fixes under maintainer review and growing</a>.</span>
@@ -185,7 +189,7 @@
 
   <section class="section fade d3">
     <h2 class="section-title">Earlier work</h2>
-    <ul class="highlights">
+    <ul class="highlights reveal-group">
       <li>
         <span class="when">2022–23</span>
         <span>Campus energy-management API for the UC Berkeley Green Initiative Fund.</span>
@@ -232,11 +236,11 @@
 
 <script>
 /* 12/2: scroll reveal for the highlights + merged-fix cards */
-(function(){var els=document.querySelectorAll('.reveal-group > *');
+(function(){var els=document.querySelectorAll('.reveal-group > *');document.querySelectorAll('.section-title').forEach(function(t){t.classList.add('st');});
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 els.forEach(function(e,i){e.classList.add('reveal');e.style.transitionDelay=(i%9)*70+'ms';});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.15});
-els.forEach(function(e){io.observe(e);});})();
+els.forEach(function(e){io.observe(e);});document.querySelectorAll('.section-title').forEach(function(t){io.observe(t);});})();
 </script>
 </body>
 </html>

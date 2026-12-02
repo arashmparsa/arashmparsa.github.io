@@ -344,3 +344,27 @@ mark.hl { background: #fff1a8; color: inherit; padding: 1px 3px; border-radius: 
   .cascade g:nth-of-type(2) circle, .cascade path { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* 12/2b: more motion, matching the GitHub profile */
+.gh-banner { margin: 1.2rem 0 .6rem; }
+.gh-banner img { width: 100%; height: auto; display: block; border-radius: 12px; }
+.gh-links { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 0 0 1.2rem; }
+.gh-links img { height: 34px; width: auto; display: block; transition: transform .2s ease; }
+.gh-links a:hover img { transform: translateY(-2px); }
+.hero .fade.d1 > p { opacity: 0; animation: rise .6s ease forwards; }
+.hero .fade.d1 > p:nth-of-type(1) { animation-delay: .15s; } .hero .fade.d1 > p:nth-of-type(2) { animation-delay: .25s; }
+.hero .fade.d1 > p:nth-of-type(3) { animation-delay: .35s; } .hero .fade.d1 > p:nth-of-type(4) { animation-delay: .45s; }
+.hero .fade.d1 > p:nth-of-type(5) { animation-delay: .55s; } .hero .fade.d1 > p:nth-of-type(6) { animation-delay: .65s; }
+.portrait { animation: glow 5s ease-in-out infinite; }
+@keyframes glow { 0%,100% { box-shadow: 0 0 0 0 rgba(47,125,140,0); } 50% { box-shadow: 0 0 0 6px rgba(47,125,140,.18); } }
+.section-title { position: relative; }
+.section-title::after { content: ""; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0; background: #2f7d8c; transition: width .8s ease; }
+.section-title.in::after { width: 48px; }
+.gh-cards a picture img { transition: transform .2s ease, box-shadow .2s ease; border-radius: 10px; }
+.gh-cards a:hover picture img { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+ul.highlights li { transition: background .2s ease; }
+ul.highlights li:hover { background: rgba(47,125,140,.06); }
+@media (prefers-reduced-motion: reduce) {
+  .hero .fade.d1 > p { animation: none; opacity: 1; } .portrait { animation: none; }
+  .section-title::after { width: 48px; transition: none; }
+}
