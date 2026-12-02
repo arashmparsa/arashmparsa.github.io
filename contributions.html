@@ -7,6 +7,13 @@
 <meta name="description" content="Merged and under-review open-source fixes by Arash Parsa in research, bioinformatics, machine learning and AI agent code.">
 <link rel="canonical" href="https://arashmparsa.github.io/contributions.html">
 <link rel="stylesheet" href="assets/css/style.css?v=20261018b">
+<style>
+.proj-row { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 6px; }
+.proj-chip { display:inline-flex; align-items:center; gap:8px; padding:6px 12px 6px 6px; border:1px solid var(--line); border-radius:999px; color:var(--ink-soft); font-size:0.9rem; text-decoration:none; }
+.proj-chip:hover { border-color:var(--muted); text-decoration:none; }
+.proj-chip img { border-radius:6px; }
+.proj-chip span:only-child { padding-left:6px; }
+</style>
 </head>
 <body>
 
@@ -29,7 +36,17 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 8 merged, 13 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 8 merged, 15 under review.</p>
+  <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/HazyResearch/intelligence-per-watt" target="_blank" rel="noopener"><img src="https://github.com/HazyResearch.png?size=64" alt="" width="28" height="28" loading="lazy"><span>intelligence-per-watt</span></a>
+    <a class="proj-chip" href="https://github.com/MultiQC/MultiQC" target="_blank" rel="noopener"><img src="https://github.com/MultiQC.png?size=64" alt="" width="28" height="28" loading="lazy"><span>MultiQC</span></a>
+    <a class="proj-chip" href="https://github.com/csinva/imodels" target="_blank" rel="noopener"><span>imodels</span></a>
+    <a class="proj-chip" href="https://github.com/chip-ai-agent/PCBRouteAgent" target="_blank" rel="noopener"><img src="https://github.com/chip-ai-agent.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PCBRouteAgent</span></a>
+    <a class="proj-chip" href="https://github.com/ForeverBlue816/PhysioWave" target="_blank" rel="noopener"><span>PhysioWave</span></a>
+    <a class="proj-chip" href="https://github.com/mims-harvard/ToolUniverse" target="_blank" rel="noopener"><img src="https://github.com/mims-harvard.png?size=64" alt="" width="28" height="28" loading="lazy"><span>ToolUniverse</span></a>
+    <a class="proj-chip" href="https://github.com/ForeverBlue816/PrismQuant" target="_blank" rel="noopener"><span>PrismQuant</span></a>
+    <a class="proj-chip" href="https://github.com/StanfordMIMI/Glyph" target="_blank" rel="noopener"><img src="https://github.com/StanfordMIMI.png?size=64" alt="" width="28" height="28" loading="lazy"><span>Glyph</span></a>
+  </div>
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
@@ -86,8 +103,20 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (13)</h2>
+    <h2 class="section-title">Under review (15)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/deepinv/deepinv/pull/1535" target="_blank" rel="noopener">DeepInverse</a></h3>
+      <p class="venue">In DeepInverse's StructuredRandom, the random-mask-plus-transform operator behind its structured random phase retrieval, the default DST-I only transformed each image row, but undersampling then cropped the image vertically, so whole rows never reached the measurements (15 of 28 in the demos). The transform now runs over both image axes, and oversampling no longer crashes.</p>
+      <span class="status">Opened Dec 1, 2026</span> <a class="repo-link" href="https://github.com/deepinv/deepinv/pull/1535" target="_blank" rel="noopener" aria-label="DeepInverse pull request 1535">deepinv/deepinv#1535</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/MiniMax-AI/MiniMax-Provider-Verifier/pull/100" target="_blank" rel="noopener">MiniMax-Provider-Verifier</a></h3>
+      <p class="venue">The tool-call match rate could never go above 0.99. One labelled test case counted toward the total, but its tool-call decision was never scored. That case is now scored, so the rate can reach 1.00.</p>
+      <span class="status">Opened Nov 30, 2026</span> <a class="repo-link" href="https://github.com/MiniMax-AI/MiniMax-Provider-Verifier/pull/100" target="_blank" rel="noopener" aria-label="MiniMax-Provider-Verifier pull request 100">MiniMax-AI/MiniMax-Provider-Verifier#100</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/hannesill/m4/pull/71" target="_blank" rel="noopener">M4</a></h3>
