@@ -388,3 +388,9 @@ ul.highlights li:hover { background: rgba(47,125,140,.06); }
   .hero-side { float: none; width: auto; max-width: 340px; margin: 0 auto 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .intro-card li { animation: none; opacity: 1; transform: none; } }
+
+/* 12/2d: larger 4:5 portrait from the studio photo */
+.hero-side { width: 320px; }
+.hero-side .portrait { width: 280px; height: 350px; border-radius: 14px; }
+.hero-side .portrait img { object-position: center top; }
+@media (max-width: 760px) { .hero-side .portrait { width: 240px; height: 300px; } }
