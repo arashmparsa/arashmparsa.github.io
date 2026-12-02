@@ -368,3 +368,23 @@ ul.highlights li:hover { background: rgba(47,125,140,.06); }
   .hero .fade.d1 > p { animation: none; opacity: 1; } .portrait { animation: none; }
   .section-title::after { width: 48px; transition: none; }
 }
+
+/* 12/2c: photo + intro card float right, text wraps around; centered; readable HTML card */
+.hero-grid { display: block; }
+.hero-grid::after { content: ""; display: block; clear: both; }
+.hero-side { float: right; width: 290px; margin: 4px 0 18px 36px; text-align: center; }
+.hero-side .portrait { width: 220px; height: 220px; margin: 0 auto; }
+.intro-card { margin: 16px auto 0; padding: 14px 16px 12px; text-align: left; border: 1px solid var(--line);
+  border-radius: 12px; background: rgba(88,166,255,.04); }
+.intro-card .ic-h { margin: 0 0 8px; font-weight: 600; font-size: 16px; color: #2f7d8c; }
+.intro-card ul { list-style: none; margin: 0; padding: 0; }
+.intro-card li { display: flex; gap: 9px; align-items: baseline; font-size: 13.5px; line-height: 1.35; margin: 5px 0;
+  opacity: 0; transform: translateX(-6px); animation: icrow .5s ease-out forwards; }
+.intro-card li i { flex: 0 0 9px; height: 9px; border-radius: 50%; display: inline-block; transform: translateY(1px); }
+.intro-card li:nth-child(1){animation-delay:.3s}.intro-card li:nth-child(2){animation-delay:.42s}.intro-card li:nth-child(3){animation-delay:.54s}
+.intro-card li:nth-child(4){animation-delay:.66s}.intro-card li:nth-child(5){animation-delay:.78s}.intro-card li:nth-child(6){animation-delay:.9s}
+@keyframes icrow { to { opacity: 1; transform: none; } }
+@media (max-width: 760px) {
+  .hero-side { float: none; width: auto; max-width: 340px; margin: 0 auto 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .intro-card li { animation: none; opacity: 1; transform: none; } }
