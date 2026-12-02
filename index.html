@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261018b">
+<link rel="stylesheet" href="assets/css/style.css?v=20261202a">
 </head>
 <body>
 
@@ -99,11 +99,12 @@
           <img src="assets/img/headshot-2026.jpg" alt="Arash Parsa">
         </div>
         <p class="portrait-cap">Bay Area, California</p>
+        <div class="intro-card"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/gh/intro-dark.svg"><img src="assets/img/gh/intro-light.svg" alt="Hi, I'm Arash: ML Engineer, LLM Agents and Evals, Clinical ML at UCSF, Open-source contributor, Embedded hardware and firmware, PCBs (UC Berkeley) bio-sensing, Bioinformatics (RNA-seq, single-cell)"></picture></div>
       </div>
     </div>
   </section>
   <!-- highlights + merged fixes (style adapted from SajjadPSavoji, MIT; same assets as the GitHub profile) -->
-  <section class="gh-cards" style="margin-top:2rem">
+  <section class="gh-cards reveal-group" style="margin-top:2rem">
     <picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/gh/highlights-dark.svg"><img src="assets/img/gh/highlights-light.svg" alt="Highlights. 8 merged open-source fixes: Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs. UCSF clinical ML: Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model. Veru365 LLM agents and evals: LLM-as-judge pipelines and red-teaming of production financial agents. 2015 bio-sensing hardware: At UC Berkeley since 2015: embedded firmware, four-layer PCBs and sensor signal processing." style="width:100%;height:auto;display:block;margin:6px 0"></picture>
     <!-- 3D contribution calendar (style from HowieHwong; generator yoshi389111/github-profile-3d-contrib, MIT), rebuilt daily by the profile repo -->
     <img src="https://raw.githubusercontent.com/arashmparsa/arashmparsa/output/contrib-3d.svg" alt="3D calendar of my GitHub contributions" loading="lazy" style="width:65%;height:auto;display:block;margin:1.2rem auto 0">
@@ -229,5 +230,13 @@
   </div>
 </footer>
 
+<script>
+/* 12/2: scroll reveal for the highlights + merged-fix cards */
+(function(){var els=document.querySelectorAll('.reveal-group > *');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+els.forEach(function(e,i){e.classList.add('reveal');e.style.transitionDelay=(i%9)*70+'ms';});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.15});
+els.forEach(function(e){io.observe(e);});})();
+</script>
 </body>
 </html>
