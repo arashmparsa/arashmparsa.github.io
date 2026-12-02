@@ -411,3 +411,8 @@ ul.highlights li:hover { background: rgba(47,125,140,.06); }
 .section-title::after { display: none; }
 .cascade g:nth-of-type(2) circle, .cascade path { animation: none !important; }
 section.fade { animation: none; opacity: 1; transform: none; }
+
+/* 12/2h: the three stats cards sit small, in one row, right under the contribution calendar */
+.gh-stats-sm { margin: .4rem 0 .2rem; gap: 6px; flex-wrap: nowrap; }
+.gh-stats-sm img { height: 112px; }
+@media (max-width: 760px) { .gh-stats-sm { flex-wrap: wrap; } .gh-stats-sm img { height: 100px; } }
