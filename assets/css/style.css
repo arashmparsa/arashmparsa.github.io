@@ -398,3 +398,8 @@ ul.highlights li:hover { background: rgba(47,125,140,.06); }
 /* 12/2e: GitHub stats cards section */
 .gh-stats-grid { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
 .gh-stats-grid img { height: 165px; width: auto; max-width: 100%; display: block; }
+
+/* 12/2f: no endless loops; each animation plays once on load */
+.cascade g:nth-of-type(2) circle { animation-iteration-count: 1; }
+.cascade path { animation-iteration-count: 3; }
+.portrait { animation: none; }
