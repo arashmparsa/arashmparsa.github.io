@@ -394,3 +394,7 @@ ul.highlights li:hover { background: rgba(47,125,140,.06); }
 .hero-side .portrait { width: 280px; height: 350px; border-radius: 14px; }
 .hero-side .portrait img { object-position: center top; }
 @media (max-width: 760px) { .hero-side .portrait { width: 240px; height: 300px; } }
+
+/* 12/2e: GitHub stats cards section */
+.gh-stats-grid { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.gh-stats-grid img { height: 165px; width: auto; max-width: 100%; display: block; }
