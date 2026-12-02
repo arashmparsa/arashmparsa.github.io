@@ -116,6 +116,31 @@
     <a href="https://github.com/StanfordMIMI/Glyph/pull/2" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/gh/oss-8-dark.svg"><img src="assets/img/gh/oss-8-light.svg" alt="StanfordMIMI/Glyph: 39 stars, PR #2 merged. Clinical reports were garbled before embedding on Windows." style="width:100%;height:auto;display:block;margin:6px 0"></picture></a>
     <p style="font-size:.85em">Star counts are a snapshot. <a href="contributions.html">All fixes, including those under review</a></p>
   </section>
+  <!-- coding time (WakaTime; idea from super-dainiu). Data = waka.json, written daily by the profile repo's waka workflow. Hidden until it exists. -->
+  <section id="waka" class="section" hidden style="margin-top:2rem">
+    <h2 class="section-title">Coding time this week</h2>
+    <p id="waka-sum" style="font-size:.9em;opacity:.8;margin:.2rem 0 .8rem"></p>
+    <div id="waka-rows" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.85em;display:grid;grid-template-columns:max-content 1fr max-content max-content;gap:.35rem .8rem;align-items:center"></div>
+    <p style="font-size:.8em;opacity:.7;margin-top:.6rem">Tracked by <a href="https://wakatime.com" target="_blank" rel="noopener">WakaTime</a>, updated daily.</p>
+  </section>
+  <script>
+  fetch("https://raw.githubusercontent.com/arashmparsa/arashmparsa/main/waka.json", {cache: "no-store"})
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => {
+      if (!d.languages || !d.languages.length) return;
+      document.getElementById("waka-sum").textContent = d.range + (d.total ? " · total " + d.total : "");
+      const rows = document.getElementById("waka-rows");
+      d.languages.forEach(l => {
+        const name = document.createElement("span"); name.textContent = l.name;
+        const bar = document.createElement("span");
+        bar.style.cssText = "height:.6rem;border-radius:3px;background:linear-gradient(90deg,#58A6FF " + l.percent + "%,rgba(127,127,127,.18) " + l.percent + "%)";
+        const t = document.createElement("span"); t.textContent = l.text;
+        const pc = document.createElement("span"); pc.textContent = l.percent.toFixed(1) + " %"; pc.style.textAlign = "right";
+        rows.append(name, bar, t, pc);
+      });
+      document.getElementById("waka").hidden = false;
+    }).catch(() => {});
+  </script>
 
   <section class="section fade d3">
     <h2 class="section-title">Recent</h2>
