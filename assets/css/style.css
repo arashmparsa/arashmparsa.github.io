@@ -403,3 +403,11 @@ ul.highlights li:hover { background: rgba(47,125,140,.06); }
 .cascade g:nth-of-type(2) circle { animation-iteration-count: 1; }
 .cascade path { animation-iteration-count: 3; }
 .portrait { animation: none; }
+
+/* 12/2g: one entrance only (hero fade). No per-paragraph, per-row or scroll animations. */
+.hero .fade.d1 > p { animation: none !important; opacity: 1 !important; transform: none !important; }
+.intro-card li { animation: none !important; opacity: 1 !important; transform: none !important; }
+.reveal, .reveal.in { opacity: 1 !important; transform: none !important; transition: none !important; }
+.section-title::after { display: none; }
+.cascade g:nth-of-type(2) circle, .cascade path { animation: none !important; }
+section.fade { animation: none; opacity: 1; transform: none; }
