@@ -6,7 +6,7 @@
 <title>Open-source contributions | Arash Parsa</title>
 <meta name="description" content="Merged and under-review open-source fixes by Arash Parsa in research, bioinformatics, machine learning and AI agent code.">
 <link rel="canonical" href="https://arashmparsa.github.io/contributions.html">
-<link rel="stylesheet" href="assets/css/style.css?v=20261018b">
+<link rel="stylesheet" href="assets/css/style.css?v=20261202h">
 <style>
 .proj-row { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 6px; }
 .proj-chip { display:inline-flex; align-items:center; gap:8px; padding:6px 12px 6px 6px; border:1px solid var(--line); border-radius:999px; color:var(--ink-soft); font-size:0.9rem; text-decoration:none; }
@@ -36,21 +36,27 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 8 merged, 15 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 9 merged, 21 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/mims-harvard/ToolUniverse" target="_blank" rel="noopener"><img src="https://github.com/mims-harvard.png?size=64" alt="" width="28" height="28" loading="lazy"><span>ToolUniverse</span></a>
     <a class="proj-chip" href="https://github.com/HazyResearch/intelligence-per-watt" target="_blank" rel="noopener"><img src="https://github.com/HazyResearch.png?size=64" alt="" width="28" height="28" loading="lazy"><span>intelligence-per-watt</span></a>
     <a class="proj-chip" href="https://github.com/MultiQC/MultiQC" target="_blank" rel="noopener"><img src="https://github.com/MultiQC.png?size=64" alt="" width="28" height="28" loading="lazy"><span>MultiQC</span></a>
     <a class="proj-chip" href="https://github.com/csinva/imodels" target="_blank" rel="noopener"><span>imodels</span></a>
     <a class="proj-chip" href="https://github.com/chip-ai-agent/PCBRouteAgent" target="_blank" rel="noopener"><img src="https://github.com/chip-ai-agent.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PCBRouteAgent</span></a>
     <a class="proj-chip" href="https://github.com/ForeverBlue816/PhysioWave" target="_blank" rel="noopener"><span>PhysioWave</span></a>
-    <a class="proj-chip" href="https://github.com/mims-harvard/ToolUniverse" target="_blank" rel="noopener"><img src="https://github.com/mims-harvard.png?size=64" alt="" width="28" height="28" loading="lazy"><span>ToolUniverse</span></a>
     <a class="proj-chip" href="https://github.com/ForeverBlue816/PrismQuant" target="_blank" rel="noopener"><span>PrismQuant</span></a>
     <a class="proj-chip" href="https://github.com/StanfordMIMI/Glyph" target="_blank" rel="noopener"><img src="https://github.com/StanfordMIMI.png?size=64" alt="" width="28" height="28" loading="lazy"><span>Glyph</span></a>
   </div>
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (8)</h2>
+    <h2 class="section-title">Merged (9)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener">ToolUniverse</a></h3>
+      <p class="venue">In Harvard's <a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a>, a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page. A <a href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener">second fix</a> made the sequence tools ignore line breaks: FASTA pasted from Ensembl or NCBI is wrapped, and a wrapped 30-nt DNA sequence with 60% GC was reported as a 2,713 Da protein with 56.25% GC. The GC-content tool also rejects protein input now, instead of reporting 8.71% "GC" for TP53.</p>
+      <span class="status">Merged Dec 2, 2026</span> <a class="repo-link" href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener" aria-label="ToolUniverse pull request 934">mims-harvard/ToolUniverse#934</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48" target="_blank" rel="noopener">intelligence-per-watt</a></h3>
@@ -85,7 +91,7 @@
 
     <div class="pub">
       <h3><a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a></h3>
-      <p class="venue">In Harvard's <a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a>, a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page.</p>
+      <p class="venue">In Harvard's <a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a>, a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page. A <a href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener">second fix</a> made the sequence tools ignore line breaks: FASTA pasted from Ensembl or NCBI is wrapped, and a wrapped 30-nt DNA sequence with 60% GC was reported as a 2,713 Da protein with 56.25% GC. The GC-content tool also rejects protein input now, instead of reporting 8.71% "GC" for TP53.</p>
       <span class="status">Merged Nov 27, 2026</span> <a class="repo-link" href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener" aria-label="ToolUniverse pull request 911">mims-harvard/ToolUniverse#911</a>
     </div>
 
@@ -103,8 +109,44 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (15)</h2>
+    <h2 class="section-title">Under review (21)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/MEDomicsLab/MEDiml-pkg/pull/30" target="_blank" rel="noopener">MEDiml</a></h3>
+      <p class="venue">six per-feature texture functions now match the IBSI phantom values, and single NGLDM features no longer crash</p>
+      <span class="status">Opened Dec 2, 2026</span> <a class="repo-link" href="https://github.com/MEDomicsLab/MEDiml-pkg/pull/30" target="_blank" rel="noopener" aria-label="MEDiml pull request 30">MEDomicsLab/MEDiml-pkg#30</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/aminfar504-del/barberry-service/pull/1" target="_blank" rel="noopener">barberry A</a></h3>
+      <p class="venue">PostgreSQL schema now loads (was MySQL ENUM), npm install fixed (jsonwebtoken 9.1.0 never existed), payments-by-order route requires login; 5 schema tests</p>
+      <span class="status">Opened Dec 2, 2026</span> <a class="repo-link" href="https://github.com/aminfar504-del/barberry-service/pull/1" target="_blank" rel="noopener" aria-label="barberry A pull request 1">aminfar504-del/barberry-service#1</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/aminfar504-del/barberry-service/pull/2" target="_blank" rel="noopener">barberry backend</a></h3>
+      <p class="venue">added the missing server code so the backend starts; customers can no longer mark their own payment paid, no self-signup as admin; 26 tests</p>
+      <span class="status">Opened Dec 2, 2026</span> <a class="repo-link" href="https://github.com/aminfar504-del/barberry-service/pull/2" target="_blank" rel="noopener" aria-label="barberry backend pull request 2">aminfar504-del/barberry-service#2</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/aminfar504-del/barberry-service/pull/3" target="_blank" rel="noopener">barberry web</a></h3>
+      <p class="venue">web app builds (Vite), login redirects work, driver license/certificate images actually upload; clicked through end to end</p>
+      <span class="status">Opened Dec 2, 2026</span> <a class="repo-link" href="https://github.com/aminfar504-del/barberry-service/pull/3" target="_blank" rel="noopener" aria-label="barberry web pull request 3">aminfar504-del/barberry-service#3</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/aminfar504-del/barberry-service/pull/4" target="_blank" rel="noopener">barberry mobile</a></h3>
+      <p class="venue">Expo app setup + missing screens; sign-in now switches screens (state was read once); Android bundle compiles, not device-tested</p>
+      <span class="status">Opened Dec 2, 2026</span> <a class="repo-link" href="https://github.com/aminfar504-del/barberry-service/pull/4" target="_blank" rel="noopener" aria-label="barberry mobile pull request 4">aminfar504-del/barberry-service#4</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/prism-oncology/sopa/pull/471" target="_blank" rel="noopener">sopa</a></h3>
+      <p class="venue">same-type cell distances are no longer capped at 2 hops with ignore_zeros=True</p>
+      <span class="status">Opened Dec 2, 2026</span> <a class="repo-link" href="https://github.com/prism-oncology/sopa/pull/471" target="_blank" rel="noopener" aria-label="sopa pull request 471">prism-oncology/sopa#471</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/deepinv/deepinv/pull/1535" target="_blank" rel="noopener">DeepInverse</a></h3>
