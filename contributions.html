@@ -36,8 +36,9 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 9 merged, 21 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 10 merged, 22 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/hahnec/mm_torch" target="_blank" rel="noopener"><span>mm_torch</span></a>
     <a class="proj-chip" href="https://github.com/mims-harvard/ToolUniverse" target="_blank" rel="noopener"><img src="https://github.com/mims-harvard.png?size=64" alt="" width="28" height="28" loading="lazy"><span>ToolUniverse</span></a>
     <a class="proj-chip" href="https://github.com/HazyResearch/intelligence-per-watt" target="_blank" rel="noopener"><img src="https://github.com/HazyResearch.png?size=64" alt="" width="28" height="28" loading="lazy"><span>intelligence-per-watt</span></a>
     <a class="proj-chip" href="https://github.com/MultiQC/MultiQC" target="_blank" rel="noopener"><img src="https://github.com/MultiQC.png?size=64" alt="" width="28" height="28" loading="lazy"><span>MultiQC</span></a>
@@ -50,7 +51,14 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (9)</h2>
+    <h2 class="section-title">Merged (10)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/hahnec/mm_torch/pull/1" target="_blank" rel="noopener">mm_torch</a></h3>
+      <p class="venue">In <a href="https://github.com/hahnec/mm_torch/pull/1" target="_blank" rel="noopener">mm_torch</a>, a PyTorch library for Mueller-matrix polarimetry with Lu-Chipman decomposition, the retarder's MR[0,0] was set on the batch dimensions instead of the matrix, so for image inputs it was wrong at most pixels (30 of 40 in a synthetic test) and the decomposition no longer rebuilt the Mueller matrix. It is now set per pixel, and M is reconstructed to 1e-15.
+</p>
+      <span class="status">Merged Dec 4, 2026</span> <a class="repo-link" href="https://github.com/hahnec/mm_torch/pull/1" target="_blank" rel="noopener" aria-label="mm_torch pull request 1">hahnec/mm_torch#1</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener">ToolUniverse</a></h3>
@@ -60,8 +68,7 @@
 
     <div class="pub">
       <h3><a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48" target="_blank" rel="noopener">intelligence-per-watt</a></h3>
-      <p class="venue">In Hazy Research's <a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48" target="_blank" rel="noopener">intelligence-per-watt</a>, which divides model accuracy by energy or power use, the GPQA loader put the correct answer at option A on every question. On 198 synthetic questions, always answering A scored 100%, which would also inflate the efficiency scores. The options are now shuffled the same way on every run, and always answering A scores 28.3%.
-</p>
+      <p class="venue">In Hazy Research's <a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48" target="_blank" rel="noopener">intelligence-per-watt</a>, which divides model accuracy by energy or power use, the GPQA loader put the correct answer at option A on every question. On 198 synthetic questions, always answering A scored 100%, which would also inflate the efficiency scores. The options are now shuffled the same way on every run, and always answering A scores 28.3%.</p>
       <span class="status">Merged Nov 30, 2026</span> <a class="repo-link" href="https://github.com/HazyResearch/intelligence-per-watt/pull/48" target="_blank" rel="noopener" aria-label="intelligence-per-watt pull request 48">HazyResearch/intelligence-per-watt#48</a>
     </div>
 
@@ -109,8 +116,14 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (21)</h2>
+    <h2 class="section-title">Under review (22)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/Adibvafa/CodonTransformer/pull/45" target="_blank" rel="noopener">CodonTransformer</a></h3>
+      <p class="venue">sequence-complexity metric no longer crashes on sequences over ~1,000 nt</p>
+      <span class="status">Opened Dec 4, 2026</span> <a class="repo-link" href="https://github.com/Adibvafa/CodonTransformer/pull/45" target="_blank" rel="noopener" aria-label="CodonTransformer pull request 45">Adibvafa/CodonTransformer#45</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/MEDomicsLab/MEDiml-pkg/pull/30" target="_blank" rel="noopener">MEDiml</a></h3>
