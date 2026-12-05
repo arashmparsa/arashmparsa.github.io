@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expertise | Arash Parsa</title>
+<meta name="description" content="Arash Parsa: areas of expertise and the work behind each.">
+<link rel="canonical" href="https://arashmparsa.github.io/expertise.html">
+<link rel="stylesheet" href="assets/css/style.css?v=20261202h">
+<style>
+.proj-row { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 6px; }
+.proj-chip { display:inline-flex; align-items:center; gap:8px; padding:6px 12px 6px 6px; border:1px solid var(--line); border-radius:999px; color:var(--ink-soft); font-size:0.9rem; text-decoration:none; }
+.proj-chip:hover { border-color:var(--muted); text-decoration:none; }
+.proj-chip img { border-radius:6px; }
+.proj-chip span:only-child { padding-left:6px; }
+.xt{width:100%;border-collapse:collapse;margin:18px 0}.xt td,.xt th{border-bottom:1px solid var(--line);padding:12px 10px;vertical-align:top;text-align:left}
+.xt .bar{font-family:ui-monospace,Consolas,monospace;white-space:nowrap;color:var(--ink-soft)}.xt th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.xt td:first-child{font-weight:600;white-space:nowrap}.xt small{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Arash Parsa</a>
+    <nav class="tabs">
+      <a href="index.html">About</a>
+      <a href="publications.html">Publications</a>
+      <a href="projects.html">Projects</a>
+      <a href="contributions.html">Open Source</a>
+      <a href="notes.html">Notes</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<div class="page-head fade d1"><p class="eyebrow">Skills</p><h1>Expertise</h1><p>What I work on and the work that backs it up.</p></div>
+<section class="section" style="border-top:none"><table class="xt"><tr><th>Area</th><th>Depth</th><th>Evidence</th></tr><tr><td>LLM agents & evaluation</td><td class="bar">████████░░ Strong</td><td>pushback-eval (multi-turn sycophancy eval, validated grader); agent-permission-gateway; LLM-as-judge pipelines and red-teaming at Veru365; scoring bugs fixed in Intelligence per Watt (GPQA answer always A) and reward-bench.</td></tr><tr><td>Bioinformatics: RNA-seq, single-cell</td><td class="bar">████████░░ Strong</td><td>scanpy-claude-agent (95.5% cell-type accuracy on PBMC3k vs 85.7%); latch-rnaseq-de (97% recall, 95% precision on planted genes); MultiQC and PyDESeq2 fixes.</td></tr><tr><td>Clinical ML</td><td class="bar">███████░░░ Strong</td><td>UCSF: point-in-time clinical trial matching from timestamped notes with a small CPU-trained model; fixes in Stanford Glyph and PhysioWave.</td></tr><tr><td>Deep learning (PyTorch)</td><td class="bar">███████░░░ Working</td><td>seq2hic (Hi-C contact maps with a dilated CNN); PrismQuant GPTQ CPU fix; mm_torch Lu-Chipman fix.</td></tr><tr><td>Embedded hardware & firmware</td><td class="bar">███████░░░ Working</td><td>UC Berkeley since 2015: embedded firmware, four-layer PCBs, sensor signal processing; PCBRouteAgent fix.</td></tr><tr><td>Data engineering</td><td class="bar">██████░░░░ Working</td><td>insider-cluster-radar (SEC Form 4 into Postgres, look-ahead-safe event study); sensor-data-pipeline (FastAPI, TimescaleDB, Redis, Kubernetes).</td></tr><tr><td>Computational optics</td><td class="bar">████░░░░░░ Growing</td><td>mm_torch merged; waveorder and EncodingInformation fixes under review.</td></tr></table></section>
+</main></body></html>
