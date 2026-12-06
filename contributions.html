@@ -38,8 +38,9 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 10 merged, 18 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 11 merged, 23 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/ScopeX-ASU/SimPhony" target="_blank" rel="noopener"><img src="https://github.com/ScopeX-ASU.png?size=64" alt="" width="28" height="28" loading="lazy"><span>SimPhony</span></a>
     <a class="proj-chip" href="https://github.com/hahnec/mm_torch" target="_blank" rel="noopener"><span>mm_torch</span></a>
     <a class="proj-chip" href="https://github.com/mims-harvard/ToolUniverse" target="_blank" rel="noopener"><img src="https://github.com/mims-harvard.png?size=64" alt="" width="28" height="28" loading="lazy"><span>ToolUniverse</span></a>
     <a class="proj-chip" href="https://github.com/HazyResearch/intelligence-per-watt" target="_blank" rel="noopener"><img src="https://github.com/HazyResearch.png?size=64" alt="" width="28" height="28" loading="lazy"><span>intelligence-per-watt</span></a>
@@ -53,12 +54,18 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (10)</h2>
+    <h2 class="section-title">Merged (11)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/ScopeX-ASU/SimPhony/pull/4" target="_blank" rel="noopener">SimPhony</a></h3>
+      <p class="venue">In ASU's <a href="https://github.com/ScopeX-ASU/SimPhony/pull/4" target="_blank" rel="noopener">SimPhony</a>, a simulator for the energy and latency of photonic AI accelerators, the energy calculator turned switching cycles into seconds with <code>10e-9</code>, which is 1e-8 rather than 1e-9. Computation latencies came out 10x too large and were then added to memory latencies in seconds. The factor is now 1e-9, and a test with a small synthetic layer checks the result; energy numbers are unchanged.
+</p>
+      <span class="status">Merged Dec 5, 2026</span> <a class="repo-link" href="https://github.com/ScopeX-ASU/SimPhony/pull/4" target="_blank" rel="noopener" aria-label="SimPhony pull request 4">ScopeX-ASU/SimPhony#4</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/hahnec/mm_torch/pull/1" target="_blank" rel="noopener">mm_torch</a></h3>
-      <p class="venue">In <a href="https://github.com/hahnec/mm_torch/pull/1" target="_blank" rel="noopener">mm_torch</a>, a PyTorch library for Mueller-matrix polarimetry with Lu-Chipman decomposition, the retarder's MR[0,0] was set on the batch dimensions instead of the matrix, so for image inputs it was wrong at most pixels (30 of 40 in a synthetic test) and the decomposition no longer rebuilt the Mueller matrix. It is now set per pixel, and M is reconstructed to 1e-15.
-</p>
+      <p class="venue">In <a href="https://github.com/hahnec/mm_torch/pull/1" target="_blank" rel="noopener">mm_torch</a>, a PyTorch library for Mueller-matrix polarimetry with Lu-Chipman decomposition, the retarder's MR[0,0] was set on the batch dimensions instead of the matrix, so for image inputs it was wrong at most pixels (30 of 40 in a synthetic test) and the decomposition no longer rebuilt the Mueller matrix. It is now set per pixel, and M is reconstructed to 1e-15.</p>
       <span class="status">Merged Dec 4, 2026</span> <a class="repo-link" href="https://github.com/hahnec/mm_torch/pull/1" target="_blank" rel="noopener" aria-label="mm_torch pull request 1">hahnec/mm_torch#1</a>
     </div>
 
@@ -118,13 +125,43 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (18)</h2>
+    <h2 class="section-title">Under review (23)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/flexcompute/tidy3d/pull/3397" target="_blank" rel="noopener">tidy3d</a></h3>
+      <p class="venue">fix(autograd): map numpy padding names to scipy correctly in GaussianFilter</p>
+      <span class="status">Opened Dec 5, 2026</span> <a class="repo-link" href="https://github.com/flexcompute/tidy3d/pull/3397" target="_blank" rel="noopener" aria-label="tidy3d pull request 3397">flexcompute/tidy3d#3397</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/PtyLab/PtyLab.py/pull/159" target="_blank" rel="noopener">PtyLab.py</a></h3>
+      <p class="venue">object TV step no longer depends on the object's arbitrary global phase</p>
+      <span class="status">Opened Dec 5, 2026</span> <a class="repo-link" href="https://github.com/PtyLab/PtyLab.py/pull/159" target="_blank" rel="noopener" aria-label="PtyLab.py pull request 159">PtyLab/PtyLab.py#159</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/Adibvafa/CodonTransformer/pull/45" target="_blank" rel="noopener">CodonTransformer</a></h3>
       <p class="venue">sequence-complexity metric no longer crashes on sequences over ~1,000 nt</p>
       <span class="status">Opened Dec 4, 2026</span> <a class="repo-link" href="https://github.com/Adibvafa/CodonTransformer/pull/45" target="_blank" rel="noopener" aria-label="CodonTransformer pull request 45">Adibvafa/CodonTransformer#45</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/allenai/reward-bench/pull/303" target="_blank" rel="noopener">reward-bench</a></h3>
+      <p class="venue">RewardBench 2 Ties score reproduces published numbers again (gpt-4.1 0.854170)</p>
+      <span class="status">Opened Dec 4, 2026</span> <a class="repo-link" href="https://github.com/allenai/reward-bench/pull/303" target="_blank" rel="noopener" aria-label="reward-bench pull request 303">allenai/reward-bench#303</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/ComputationalOpticsGroup/COG-dynamic-OCT-contrast-generation-library/pull/1" target="_blank" rel="noopener">COG-dynamic-OCT-contrast-generation-library</a></h3>
+      <p class="venue">Fix vliv_postprocessing ignoring compute_VoV (saved VoV was all zeros)</p>
+      <span class="status">Opened Dec 4, 2026</span> <a class="repo-link" href="https://github.com/ComputationalOpticsGroup/COG-dynamic-OCT-contrast-generation-library/pull/1" target="_blank" rel="noopener" aria-label="COG-dynamic-OCT-contrast-generation-library pull request 1">ComputationalOpticsGroup/COG-dynamic-OCT-contrast-generation-library#1</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/Biohub/waveorder/pull/608" target="_blank" rel="noopener">waveorder</a></h3>
+      <p class="venue">fix(models): scale z padding by the axial upsampling factor in 3D transfer functions</p>
+      <span class="status">Opened Dec 4, 2026</span> <a class="repo-link" href="https://github.com/Biohub/waveorder/pull/608" target="_blank" rel="noopener" aria-label="waveorder pull request 608">Biohub/waveorder#608</a>
     </div>
 
     <div class="pub">
