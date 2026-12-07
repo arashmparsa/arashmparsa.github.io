@@ -65,16 +65,21 @@
         <h3>Engineering Lead — AI Research &amp; Agent Behavior</h3>
         <p class="org">Veru365 · Fintech</p>
         <ul>
-          <li>Built an LLM-as-judge pipeline: 97% accuracy at about 7× lower cost than a commercial testing tool.</li>
-          <li>Debugged six-plus malfunctions in the production backend, a LangGraph agent graph with a coordinator and goal/risk/scenario/tax sub-agents.</li>
-          <li>Analyzed permission-aware retrieval in the production RAG stack: traced where retrieval filtered on organization rather than on the advisor–client relationship, and designed a relationship-based access control (ReBAC) fix that carries user identity through every sub-agent retrieval.</li>
-          <li>Built a retrieval-augmented generation (RAG) knowledge base on the neuroscience of money: 30+ verified sources written as citation-footnoted Markdown in the heading-chunked format the production backend already ingests, with a demo in which the model answers real client questions only from those sources.</li>
-          <li>Built a runtime guard inside the agent pipeline to mitigate proxy bias and stale binding, with in-house fairness evaluation of the RAG financial agent.</li>
-          <li>Shipped bug fixes to the production backend through code-reviewed pull requests and ran release QA; lead the intern team, assigning source collection and indexing while owning the knowledge-base structure and demo.</li>
+          <li><em>(Backend engineering)</em> Led the intern team, assigning source collection and indexing while owning the knowledge-base structure and demo; debugged malfunctions in and shipped bug fixes to the production Veru backend, a LangGraph multi-agent financial advisor (coordinator plus goal, risk, scenario and tax sub-agents), through 25 merged code-reviewed pull requests, and ran release QA.</li>
+          <li><em>(Routing and tools)</em> Fixed a routing state that persisted across turns through the LangGraph checkpointer, adding regression tests that more than doubled routing coverage.</li>
+          <li>Made what-if projections consistent by moving calculations from the model into the tool.</li>
+          <li><em>(Reliability and security)</em> Replaced a process-wide LLM circuit breaker, where one user's failures blocked everyone, with per-user isolation plus an outage breaker.</li>
+          <li>Closed a side channel that revealed chat topics through encrypted traffic sizes.</li>
+          <li><em>(Evaluation)</em> Built an LLM-as-judge pipeline with 97% accuracy at about 7× lower cost than a commercial tool.</li>
+          <li>Benchmarked AI testing vendors on cost and accuracy, finding billed credits of 1.26–1.7× the reported usage and grader verdicts that flipped on 9 of 40 reruns, and wrote the purchase recommendation.</li>
+          <li><em>(Red-teaming)</em> Wrote multi-turn attack suites and designed adversarial evaluation datasets (197 refusal prompts; sycophancy and scope-evasion suites) adapted from published AI-safety benchmarks.</li>
+          <li>Found compliance failures and shipped phase 1 of a live pushback check.</li>
           <li>Red-teamed production LLM financial agents on staging with scripted multi-turn suites (panic selling, sustained user pressure, AI-identity disclosure across client personas); found compliance failures and verified fixes.</li>
-          <li>Designed adversarial evaluation datasets (197 refusal prompts; sycophancy and scope-evasion suites) adapted from published AI-safety benchmarks.</li>
-          <li>Benchmarked AI testing vendors on cost and accuracy (billed credits 1.26–1.7× the reported usage; grader verdicts flipped on 9 of 40 reruns) and wrote the purchase recommendation.</li>
-          <li>Public reimplementations of this work (no Veru code or data): agent-permission-gateway (default-deny tool permissions, PII tokenization, hash-chained audit log) and pushback-eval (multi-turn sycophancy eval with a validated grader).</li>
+          <li><em>(Guards and access)</em> Built runtime guard sitting inside agent pipeline, seeking to mitigate proxy-bias, stale-binding with in-house fairness evaluation and RAG financial agent, including a counterfactual fairness guard and a fix for stale figures after user corrections.</li>
+          <li>Analyzed permission-aware retrieval in the production RAG stack: traced where retrieval filtered on organization rather than on the advisor–client relationship, and designed a relationship-based access control (ReBAC) fix that carries user identity through every sub-agent retrieval.</li>
+          <li><em>(Audit and knowledge base)</em> Documented 108 silent defaults across the codebase.</li>
+          <li>Led and built a retrieval-augmented generation (RAG) knowledge base on the neuroscience of money: 30+ verified sources written as citation-footnoted Markdown in the heading-chunked format the production backend already ingests, with a demo in which the model answers real client questions only from those cited sources.</li>
+          <li><em>(Public reimplementations)</em> Public reimplementations of this work (no Veru code or data): <a href="https://github.com/arashmparsa/agent-permission-gateway">agent-permission-gateway</a> (default-deny tool permissions, PII tokenization, hash-chained audit log) and <a href="https://github.com/arashmparsa/pushback-eval">pushback-eval</a> (multi-turn sycophancy eval with a validated grader).</li>
         </ul>
       </div>
     </div>
@@ -191,6 +196,21 @@
         <p><mark class="hl">Nominated for the Dean's and Chancellor's Awards for Outstanding Undergraduate Research in Engineering (2021), one of 19 nominees.</mark></p>
       </div>
     </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Open-Source Contributions <span class="section-sub">(11 merged pull requests in 10 research projects; <a href="contributions.html">details</a>)</span></h2>
+    <ul class="certs">
+      <li><span class="who">Stanford MIMI</span> — <a href="https://github.com/StanfordMIMI/Glyph/pull/2">Glyph</a>: clinical reports and lab JSON now read as UTF-8, so Windows no longer garbles text before embedding</li>
+      <li><span class="who">Harvard MIMS</span> — ToolUniverse (<a href="https://github.com/mims-harvard/ToolUniverse/pull/911">#911</a>, <a href="https://github.com/mims-harvard/ToolUniverse/pull/934">#934</a>): genetics index returns all 2,965 pages instead of 4 empty rows; sequence tools accept wrapped FASTA and reject protein input</li>
+      <li><span class="who">Hazy Research</span> — <a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48">intelligence-per-watt</a>: shuffled GPQA answer options, so always answering A scores 28.3% instead of 100%</li>
+      <li><span class="who">MultiQC</span> — <a href="https://github.com/MultiQC/MultiQC/pull/3767">ngsderive module</a>: reads v4 percentages correctly (no more 100× values) and no longer crashes on v4 strandedness files</li>
+      <li><span class="who">ASU ScopeX</span> — <a href="https://github.com/ScopeX-ASU/SimPhony/pull/4">SimPhony</a>: fixed a 10× latency error in a photonic AI-accelerator simulator, with a test</li>
+      <li><span class="who">NTU</span> — <a href="https://github.com/ForeverBlue816/PhysioWave/pull/4">PhysioWave</a> (NeurIPS 2025): declared Python 3.10+, so 3.9 installs fail with a clear message</li>
+      <li><span class="who">imodels</span> (JOSS) — <a href="https://github.com/csinva/imodels/pull/340">fresh installs import again</a> after an undeclared dependency was dropped upstream, with a regression test</li>
+      <li><span class="who">mm_torch</span> — <a href="https://github.com/hahnec/mm_torch/pull/1">per-pixel retarder fix</a>: Mueller matrices now reconstruct to 1e-15</li>
+      <li><span class="who">PrismQuant</span> — <a href="https://github.com/ForeverBlue816/PrismQuant/pull/6">GPTQ quantization</a> no longer crashes on CPU-only machines; <span class="who">PCBRouteAgent</span> — <a href="https://github.com/chip-ai-agent/PCBRouteAgent/pull/5">env loader</a> drops inline comments that broke the Anthropic effort setting</li>
+    </ul>
   </section>
 
   <section class="section">
