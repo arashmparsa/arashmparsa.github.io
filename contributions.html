@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Open-source contributions | Arash Mehrabi Parsa (Arash Parsa)</title>
-<meta name="description" content="Merged and under-review open-source fixes by Arash Mehrabi Parsa (Arash Parsa) in research, bioinformatics, machine learning and AI agent code.">
+<title>Open-source contributions | Arash Parsa</title>
+<meta name="description" content="Merged and under-review open-source fixes by Arash Parsa in research, bioinformatics, machine learning and AI agent code.">
 <link rel="canonical" href="https://arashmparsa.github.io/contributions.html">
 <link rel="stylesheet" href="assets/css/style.css?v=20261202h">
 <style>
@@ -38,8 +38,11 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 11 merged, 23 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 14 merged, 20 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/PtyLab/PtyLab.py" target="_blank" rel="noopener"><img src="https://github.com/PtyLab.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PtyLab.py</span></a>
+    <a class="proj-chip" href="https://github.com/hannesill/m4" target="_blank" rel="noopener"><span>M4</span></a>
+    <a class="proj-chip" href="https://github.com/modelscope/evalscope" target="_blank" rel="noopener"><img src="https://github.com/modelscope.png?size=64" alt="" width="28" height="28" loading="lazy"><span>EvalScope</span></a>
     <a class="proj-chip" href="https://github.com/ScopeX-ASU/SimPhony" target="_blank" rel="noopener"><img src="https://github.com/ScopeX-ASU.png?size=64" alt="" width="28" height="28" loading="lazy"><span>SimPhony</span></a>
     <a class="proj-chip" href="https://github.com/hahnec/mm_torch" target="_blank" rel="noopener"><span>mm_torch</span></a>
     <a class="proj-chip" href="https://github.com/mims-harvard/ToolUniverse" target="_blank" rel="noopener"><img src="https://github.com/mims-harvard.png?size=64" alt="" width="28" height="28" loading="lazy"><span>ToolUniverse</span></a>
@@ -54,12 +57,30 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (11)</h2>
+    <h2 class="section-title">Merged (14)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/PtyLab/PtyLab.py/pull/159" target="_blank" rel="noopener">PtyLab.py</a></h3>
+      <p class="venue">In <a href="https://github.com/PtyLab/PtyLab.py/pull/159" target="_blank" rel="noopener">PtyLab</a>, a Python package for conventional and Fourier ptychography, the object's total-variation step divided by <code>sqrt((gy + gx)**2)</code> instead of the gradient magnitude. For a complex object that made the step depend on the object's global phase, which is arbitrary in ptychography. It now uses <code>sqrt(|gy|**2 + |gx|**2)</code>, as PtyLab.m does; starting ePIE from the object times 1 or 1j now agrees to 3.3e-6 instead of 7.6e-3.</p>
+      <span class="status">Merged Dec 7, 2026</span> <a class="repo-link" href="https://github.com/PtyLab/PtyLab.py/pull/159" target="_blank" rel="noopener" aria-label="PtyLab.py pull request 159">PtyLab/PtyLab.py#159</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/hannesill/m4/pull/71" target="_blank" rel="noopener">M4</a></h3>
+      <p class="venue">In <a href="https://github.com/hannesill/m4/pull/71" target="_blank" rel="noopener">M4</a>, which gives AI agents access to clinical databases such as MIMIC-IV and eICU, <code>m4 config claude</code> read and wrote the Claude Desktop config in the Windows default encoding, which could garble or drop other MCP servers' settings and report a failure after setup had worked. It now reads and writes the file as UTF-8.</p>
+      <span class="status">Merged Dec 7, 2026</span> <a class="repo-link" href="https://github.com/hannesill/m4/pull/71" target="_blank" rel="noopener" aria-label="M4 pull request 71">hannesill/m4#71</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/modelscope/evalscope/pull/2340" target="_blank" rel="noopener">EvalScope</a></h3>
+      <p class="venue">In <a href="https://github.com/modelscope/evalscope/pull/2340" target="_blank" rel="noopener">EvalScope</a>, ModelScope's framework for evaluating LLMs, the ProcessBench prompt template was not a raw string, so Python turned the <code>\b</code> in <code>\boxed{}</code> into a backspace character and every prompt asked for the answer in <code>oxed{}</code>. The scorer only reads the index from <code>\boxed{...}</code>, so a model that gave the right index in another format got no credit. The backslash is now escaped, matching the official template.
+</p>
+      <span class="status">Merged Dec 7, 2026</span> <a class="repo-link" href="https://github.com/modelscope/evalscope/pull/2340" target="_blank" rel="noopener" aria-label="EvalScope pull request 2340">modelscope/evalscope#2340</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/ScopeX-ASU/SimPhony/pull/4" target="_blank" rel="noopener">SimPhony</a></h3>
-      <p class="venue">In ASU's <a href="https://github.com/ScopeX-ASU/SimPhony/pull/4" target="_blank" rel="noopener">SimPhony</a>, a simulator for the energy and latency of photonic AI accelerators, the energy calculator turned switching cycles into seconds with <code>10e-9</code>, which is 1e-8 rather than 1e-9. Computation latencies came out 10x too large and were then added to memory latencies in seconds. The factor is now 1e-9, and a test with a small synthetic layer checks the result; energy numbers are unchanged.
-</p>
+      <p class="venue">In ASU's <a href="https://github.com/ScopeX-ASU/SimPhony/pull/4" target="_blank" rel="noopener">SimPhony</a>, a simulator for the energy and latency of photonic AI accelerators, the energy calculator turned switching cycles into seconds with <code>10e-9</code>, which is 1e-8 rather than 1e-9. Computation latencies came out 10x too large and were then added to memory latencies in seconds. The factor is now 1e-9, and a test with a small synthetic layer checks the result; energy numbers are unchanged.</p>
       <span class="status">Merged Dec 5, 2026</span> <a class="repo-link" href="https://github.com/ScopeX-ASU/SimPhony/pull/4" target="_blank" rel="noopener" aria-label="SimPhony pull request 4">ScopeX-ASU/SimPhony#4</a>
     </div>
 
@@ -125,19 +146,19 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (23)</h2>
+    <h2 class="section-title">Under review (20)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
 
     <div class="pub">
-      <h3><a href="https://github.com/flexcompute/tidy3d/pull/3397" target="_blank" rel="noopener">tidy3d</a></h3>
-      <p class="venue">fix(autograd): map numpy padding names to scipy correctly in GaussianFilter</p>
-      <span class="status">Opened Dec 5, 2026</span> <a class="repo-link" href="https://github.com/flexcompute/tidy3d/pull/3397" target="_blank" rel="noopener" aria-label="tidy3d pull request 3397">flexcompute/tidy3d#3397</a>
+      <h3><a href="https://github.com/TissueImageAnalytics/tiatoolbox/pull/1198" target="_blank" rel="noopener">tiatoolbox</a></h3>
+      <p class="venue">QuPath export keeps holes in segmented tissue regions</p>
+      <span class="status">Opened Dec 6, 2026</span> <a class="repo-link" href="https://github.com/TissueImageAnalytics/tiatoolbox/pull/1198" target="_blank" rel="noopener" aria-label="tiatoolbox pull request 1198">TissueImageAnalytics/tiatoolbox#1198</a>
     </div>
 
     <div class="pub">
-      <h3><a href="https://github.com/PtyLab/PtyLab.py/pull/159" target="_blank" rel="noopener">PtyLab.py</a></h3>
-      <p class="venue">object TV step no longer depends on the object's arbitrary global phase</p>
-      <span class="status">Opened Dec 5, 2026</span> <a class="repo-link" href="https://github.com/PtyLab/PtyLab.py/pull/159" target="_blank" rel="noopener" aria-label="PtyLab.py pull request 159">PtyLab/PtyLab.py#159</a>
+      <h3><a href="https://github.com/rollroyces/deepcatch/pull/11" target="_blank" rel="noopener">deepcatch</a></h3>
+      <p class="venue">Decision-curve table keeps the ROC point exactly at 0.80/0.90 specificity</p>
+      <span class="status">Opened Dec 6, 2026</span> <a class="repo-link" href="https://github.com/rollroyces/deepcatch/pull/11" target="_blank" rel="noopener" aria-label="deepcatch pull request 11">rollroyces/deepcatch#11</a>
     </div>
 
     <div class="pub">
@@ -171,12 +192,6 @@
     </div>
 
     <div class="pub">
-      <h3><a href="https://github.com/prism-oncology/sopa/pull/471" target="_blank" rel="noopener">sopa</a></h3>
-      <p class="venue">same-type cell distances are no longer capped at 2 hops with ignore_zeros=True</p>
-      <span class="status">Opened Dec 2, 2026</span> <a class="repo-link" href="https://github.com/prism-oncology/sopa/pull/471" target="_blank" rel="noopener" aria-label="sopa pull request 471">prism-oncology/sopa#471</a>
-    </div>
-
-    <div class="pub">
       <h3><a href="https://github.com/deepinv/deepinv/pull/1535" target="_blank" rel="noopener">DeepInverse</a></h3>
       <p class="venue">In DeepInverse's StructuredRandom, the random-mask-plus-transform operator behind its structured random phase retrieval, the default DST-I only transformed each image row, but undersampling then cropped the image vertically, so whole rows never reached the measurements (15 of 28 in the demos). The transform now runs over both image axes, and oversampling no longer crashes.</p>
       <span class="status">Opened Dec 1, 2026</span> <a class="repo-link" href="https://github.com/deepinv/deepinv/pull/1535" target="_blank" rel="noopener" aria-label="DeepInverse pull request 1535">deepinv/deepinv#1535</a>
@@ -186,12 +201,6 @@
       <h3><a href="https://github.com/MiniMax-AI/MiniMax-Provider-Verifier/pull/100" target="_blank" rel="noopener">MiniMax-Provider-Verifier</a></h3>
       <p class="venue">The tool-call match rate could never go above 0.99. One labelled test case counted toward the total, but its tool-call decision was never scored. That case is now scored, so the rate can reach 1.00.</p>
       <span class="status">Opened Nov 30, 2026</span> <a class="repo-link" href="https://github.com/MiniMax-AI/MiniMax-Provider-Verifier/pull/100" target="_blank" rel="noopener" aria-label="MiniMax-Provider-Verifier pull request 100">MiniMax-AI/MiniMax-Provider-Verifier#100</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/hannesill/m4/pull/71" target="_blank" rel="noopener">M4</a></h3>
-      <p class="venue">On Windows, <code>m4 config claude</code> could garble or remove other MCP servers' settings in Claude Desktop, and could report a failure after setup had worked. It now reads and writes the file as UTF-8 and no longer fails when the terminal can't show an emoji.</p>
-      <span class="status">Opened Nov 28, 2026</span> <a class="repo-link" href="https://github.com/hannesill/m4/pull/71" target="_blank" rel="noopener" aria-label="M4 pull request 71">hannesill/m4#71</a>
     </div>
 
     <div class="pub">
@@ -246,12 +255,6 @@
       <h3><a href="https://github.com/cyber-arena-ai/octagon/pull/4" target="_blank" rel="noopener">CyberArena</a></h3>
       <p class="venue">When model calls overlapped, the tokens-per-second metric could measure too short a time span and report too high a speed. Calls at 0-100 s and 50-60 s gave 20 tokens/s instead of 10. The span now starts at the earliest call.</p>
       <span class="status">Opened Nov 24, 2026</span> <a class="repo-link" href="https://github.com/cyber-arena-ai/octagon/pull/4" target="_blank" rel="noopener" aria-label="CyberArena pull request 4">cyber-arena-ai/octagon#4</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/ESPARGOS/pyespargos/pull/17" target="_blank" rel="noopener">ESPARGOS</a></h3>
-      <p class="venue">Adds a helper that places Wi-Fi channel measurements (CSI) in the correct FFT bins for L-LTF, HT20, HT40 and HE20. Putting the HT40 gap in the middle of the grid adds false energy to the channel impulse response.</p>
-      <span class="status">Opened Nov 24, 2026</span> <a class="repo-link" href="https://github.com/ESPARGOS/pyespargos/pull/17" target="_blank" rel="noopener" aria-label="ESPARGOS pull request 17">ESPARGOS/pyespargos#17</a>
     </div>
 
     <div class="pub">
