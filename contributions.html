@@ -38,8 +38,9 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 14 merged, 20 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 15 merged, 23 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/HealthRex/PhysicianBench" target="_blank" rel="noopener"><img src="https://github.com/HealthRex.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PhysicianBench</span></a>
     <a class="proj-chip" href="https://github.com/PtyLab/PtyLab.py" target="_blank" rel="noopener"><img src="https://github.com/PtyLab.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PtyLab.py</span></a>
     <a class="proj-chip" href="https://github.com/hannesill/m4" target="_blank" rel="noopener"><span>M4</span></a>
     <a class="proj-chip" href="https://github.com/modelscope/evalscope" target="_blank" rel="noopener"><img src="https://github.com/modelscope.png?size=64" alt="" width="28" height="28" loading="lazy"><span>EvalScope</span></a>
@@ -57,7 +58,14 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (14)</h2>
+    <h2 class="section-title">Merged (15)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/HealthRex/PhysicianBench/issues/7" target="_blank" rel="noopener">PhysicianBench</a></h3>
+      <p class="venue">In Stanford HealthRex's <a href="https://github.com/HealthRex/PhysicianBench/issues/7" target="_blank" rel="noopener">PhysicianBench</a>, a benchmark that grades LLM agents on physician tasks in an EHR, the medication-frequency check matched patterns anywhere in the order text, so a checkpoint asking for a once-daily dose also accepted "twice daily" and "three times daily". I showed this with the real validator alongside another user's report of the opposite case, and the maintainers fixed both directions in <a href="https://github.com/HealthRex/PhysicianBench/commit/58e5bd2" target="_blank" rel="noopener">58e5bd2</a>.
+</p>
+      <span class="status">Accepted</span> <a class="repo-link" href="https://github.com/HealthRex/PhysicianBench/issues/7" target="_blank" rel="noopener" aria-label="PhysicianBench issue 7">HealthRex/PhysicianBench#7</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/PtyLab/PtyLab.py/pull/159" target="_blank" rel="noopener">PtyLab.py</a></h3>
@@ -73,8 +81,7 @@
 
     <div class="pub">
       <h3><a href="https://github.com/modelscope/evalscope/pull/2340" target="_blank" rel="noopener">EvalScope</a></h3>
-      <p class="venue">In <a href="https://github.com/modelscope/evalscope/pull/2340" target="_blank" rel="noopener">EvalScope</a>, ModelScope's framework for evaluating LLMs, the ProcessBench prompt template was not a raw string, so Python turned the <code>\b</code> in <code>\boxed{}</code> into a backspace character and every prompt asked for the answer in <code>oxed{}</code>. The scorer only reads the index from <code>\boxed{...}</code>, so a model that gave the right index in another format got no credit. The backslash is now escaped, matching the official template.
-</p>
+      <p class="venue">In <a href="https://github.com/modelscope/evalscope/pull/2340" target="_blank" rel="noopener">EvalScope</a>, ModelScope's framework for evaluating LLMs, the ProcessBench prompt template was not a raw string, so Python turned the <code>\b</code> in <code>\boxed{}</code> into a backspace character and every prompt asked for the answer in <code>oxed{}</code>. The scorer only reads the index from <code>\boxed{...}</code>, so a model that gave the right index in another format got no credit. The backslash is now escaped, matching the official template.</p>
       <span class="status">Merged Dec 7, 2026</span> <a class="repo-link" href="https://github.com/modelscope/evalscope/pull/2340" target="_blank" rel="noopener" aria-label="EvalScope pull request 2340">modelscope/evalscope#2340</a>
     </div>
 
@@ -146,8 +153,26 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (20)</h2>
+    <h2 class="section-title">Under review (23)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/3dem/relion/pull/1392" target="_blank" rel="noopener">RELION</a></h3>
+      <p class="venue">Tomo import no longer gives later tilt-series another mdoc's movies/angles/doses; --prefix imports work</p>
+      <span class="status">Opened Dec 7, 2026</span> <a class="repo-link" href="https://github.com/3dem/relion/pull/1392" target="_blank" rel="noopener" aria-label="RELION pull request 1392">3dem/relion#1392</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/MultiQC/test-data/pull/417" target="_blank" rel="noopener">MultiQC test-data</a></h3>
+      <p class="venue">Added real ngsderive v4 outputs to MultiQC's test data, as the maintainer asked after the v4 fix, and noted two v4 files MultiQC does not detect yet.</p>
+      <span class="status">Opened Dec 7, 2026</span> <a class="repo-link" href="https://github.com/MultiQC/test-data/pull/417" target="_blank" rel="noopener" aria-label="MultiQC test-data pull request 417">MultiQC/test-data#417</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/AISysSim/SysSim/pull/19" target="_blank" rel="noopener">SysSim</a></h3>
+      <p class="venue">pipeline-parallel stages no longer charged the whole model's DP sync + Adam bytes</p>
+      <span class="status">Opened Dec 7, 2026</span> <a class="repo-link" href="https://github.com/AISysSim/SysSim/pull/19" target="_blank" rel="noopener" aria-label="SysSim pull request 19">AISysSim/SysSim#19</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/TissueImageAnalytics/tiatoolbox/pull/1198" target="_blank" rel="noopener">tiatoolbox</a></h3>
