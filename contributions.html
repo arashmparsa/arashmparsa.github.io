@@ -38,8 +38,9 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 15 merged, 23 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 16 merged, 28 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/EvoScientist/EvoScientist" target="_blank" rel="noopener"><img src="https://github.com/EvoScientist.png?size=64" alt="" width="28" height="28" loading="lazy"><span>EvoScientist</span></a>
     <a class="proj-chip" href="https://github.com/HealthRex/PhysicianBench" target="_blank" rel="noopener"><img src="https://github.com/HealthRex.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PhysicianBench</span></a>
     <a class="proj-chip" href="https://github.com/PtyLab/PtyLab.py" target="_blank" rel="noopener"><img src="https://github.com/PtyLab.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PtyLab.py</span></a>
     <a class="proj-chip" href="https://github.com/hannesill/m4" target="_blank" rel="noopener"><span>M4</span></a>
@@ -58,7 +59,13 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (15)</h2>
+    <h2 class="section-title">Merged (16)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/EvoScientist/EvoScientist/pull/925" target="_blank" rel="noopener">EvoScientist</a></h3>
+      <p class="venue">In <a href="https://github.com/EvoScientist/EvoScientist/pull/925" target="_blank" rel="noopener">EvoScientist</a>, a framework of self-evolving AI-scientist agents, one half-typed server entry in <code>mcp.yaml</code> (an empty body or a key with no value) crashed the MCP loader, so the agents lost the tools of every configured server, not just the broken one. Bad entries are now skipped with a warning that names the server and the empty field, and the other servers still load.</p>
+      <span class="status">Merged Dec 8, 2026</span> <a class="repo-link" href="https://github.com/EvoScientist/EvoScientist/pull/925" target="_blank" rel="noopener" aria-label="EvoScientist pull request 925">EvoScientist/EvoScientist#925</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/HealthRex/PhysicianBench/issues/7" target="_blank" rel="noopener">PhysicianBench</a></h3>
@@ -153,8 +160,32 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (23)</h2>
+    <h2 class="section-title">Under review (28)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/Waller-Lab/EncodingInformation/pull/93" target="_blank" rel="noopener">EncodingInformation</a></h3>
+      <p class="venue">Fix per-pixel NLL of the stationary Gaussian process for images larger than the patch</p>
+      <span class="status">Opened Dec 8, 2026</span> <a class="repo-link" href="https://github.com/Waller-Lab/EncodingInformation/pull/93" target="_blank" rel="noopener" aria-label="EncodingInformation pull request 93">Waller-Lab/EncodingInformation#93</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/reymond-group/smilesDrawer/pull/331" target="_blank" rel="noopener">smilesDrawer</a></h3>
+      <p class="venue">Cage molecules no longer draw atoms on top of each other (#309)</p>
+      <span class="status">Opened Dec 8, 2026</span> <a class="repo-link" href="https://github.com/reymond-group/smilesDrawer/pull/331" target="_blank" rel="noopener" aria-label="smilesDrawer pull request 331">reymond-group/smilesDrawer#331</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/FlorentinCDX/Beckmann-Transport-Models/pull/1" target="_blank" rel="noopener">Beckmann Transport Models</a></h3>
+      <p class="venue">integrate() snapshots cover the full trajectory</p>
+      <span class="status">Opened Dec 8, 2026</span> <a class="repo-link" href="https://github.com/FlorentinCDX/Beckmann-Transport-Models/pull/1" target="_blank" rel="noopener" aria-label="Beckmann Transport Models pull request 1">FlorentinCDX/Beckmann-Transport-Models#1</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/scverse/cellrank/pull/1400" target="_blank" rel="noopener">CellRank</a></h3>
+      <p class="venue">KL priming degree is correct for cells with zero fate probabilities (all terminal cells)</p>
+      <span class="status">Opened Dec 8, 2026</span> <a class="repo-link" href="https://github.com/scverse/cellrank/pull/1400" target="_blank" rel="noopener" aria-label="CellRank pull request 1400">scverse/cellrank#1400</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/3dem/relion/pull/1392" target="_blank" rel="noopener">RELION</a></h3>
@@ -172,6 +203,18 @@
       <h3><a href="https://github.com/AISysSim/SysSim/pull/19" target="_blank" rel="noopener">SysSim</a></h3>
       <p class="venue">pipeline-parallel stages no longer charged the whole model's DP sync + Adam bytes</p>
       <span class="status">Opened Dec 7, 2026</span> <a class="repo-link" href="https://github.com/AISysSim/SysSim/pull/19" target="_blank" rel="noopener" aria-label="SysSim pull request 19">AISysSim/SysSim#19</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/QI2lab/mcSIM/pull/14" target="_blank" rel="noopener">mcSIM</a></h3>
+      <p class="venue">Fix d/da1 entry of get_band_mixing_matrix_jac</p>
+      <span class="status">Opened Dec 7, 2026</span> <a class="repo-link" href="https://github.com/QI2lab/mcSIM/pull/14" target="_blank" rel="noopener" aria-label="mcSIM pull request 14">QI2lab/mcSIM#14</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/liyuzhu1998/Autopsy-Virtual-Staining/pull/3" target="_blank" rel="noopener">Autopsy-Virtual-Staining</a></h3>
+      <p class="venue">Fix bilinear_sampler so an identity theta returns the input (#1)</p>
+      <span class="status">Opened Dec 7, 2026</span> <a class="repo-link" href="https://github.com/liyuzhu1998/Autopsy-Virtual-Staining/pull/3" target="_blank" rel="noopener" aria-label="Autopsy-Virtual-Staining pull request 3">liyuzhu1998/Autopsy-Virtual-Staining#3</a>
     </div>
 
     <div class="pub">
@@ -244,12 +287,6 @@
       <h3><a href="https://github.com/scverse/PyDESeq2/pull/553" target="_blank" rel="noopener">PyDESeq2</a></h3>
       <p class="venue">In the <code>greater</code>, <code>less</code> and <code>lessAbs</code> tests, genes whose Wald statistic was clipped to 0 got a p-value of exactly 0.5. The p-value now comes from the unclipped statistic, as in DESeq2. In one small example, it changed from 0.5 to 0.9977, matching R's formula.</p>
       <span class="status">Opened Nov 27, 2026</span> <a class="repo-link" href="https://github.com/scverse/PyDESeq2/pull/553" target="_blank" rel="noopener" aria-label="PyDESeq2 pull request 553">scverse/PyDESeq2#553</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/EvoScientist/EvoScientist/pull/925" target="_blank" rel="noopener">EvoScientist</a></h3>
-      <p class="venue">One incomplete entry in <code>mcp.yaml</code> could stop the tools from every MCP server from loading. Bad entries are now skipped with a warning, and the other servers still load.</p>
-      <span class="status">Opened Nov 27, 2026</span> <a class="repo-link" href="https://github.com/EvoScientist/EvoScientist/pull/925" target="_blank" rel="noopener" aria-label="EvoScientist pull request 925">EvoScientist/EvoScientist#925</a>
     </div>
 
     <div class="pub">
