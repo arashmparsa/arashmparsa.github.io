@@ -38,8 +38,9 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 16 merged, 28 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 17 merged, 37 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/insitro/redun" target="_blank" rel="noopener"><img src="https://github.com/insitro.png?size=64" alt="" width="28" height="28" loading="lazy"><span>insitro redun</span></a>
     <a class="proj-chip" href="https://github.com/EvoScientist/EvoScientist" target="_blank" rel="noopener"><img src="https://github.com/EvoScientist.png?size=64" alt="" width="28" height="28" loading="lazy"><span>EvoScientist</span></a>
     <a class="proj-chip" href="https://github.com/HealthRex/PhysicianBench" target="_blank" rel="noopener"><img src="https://github.com/HealthRex.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PhysicianBench</span></a>
     <a class="proj-chip" href="https://github.com/PtyLab/PtyLab.py" target="_blank" rel="noopener"><img src="https://github.com/PtyLab.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PtyLab.py</span></a>
@@ -59,7 +60,13 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (16)</h2>
+    <h2 class="section-title">Merged (17)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener">insitro redun</a></h3>
+      <p class="venue">In insitro's <a href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener">redun</a>, a workflow engine for data and bioinformatics pipelines, a custom exception whose <code>__init__</code> takes several arguments could not be unpickled, so the redun console showed the failed task's error as "Unknown". When that happens the preview now rebuilds the exception without calling its constructor, so the real error type, message and attributes are shown.</p>
+      <span class="status">Merged Dec 12, 2026</span> <a class="repo-link" href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener" aria-label="insitro redun pull request 139">insitro/redun#139</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/EvoScientist/EvoScientist/pull/925" target="_blank" rel="noopener">EvoScientist</a></h3>
@@ -160,8 +167,74 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (28)</h2>
+    <h2 class="section-title">Under review (37)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/czbiohub-sf/grassp/pull/49" target="_blank" rel="noopener">grassp</a></h3>
+      <p class="venue">mr_score no longer subtracts the robust center twice (assume_centered=False)</p>
+      <span class="status">Opened Dec 11, 2026</span> <a class="repo-link" href="https://github.com/czbiohub-sf/grassp/pull/49" target="_blank" rel="noopener" aria-label="grassp pull request 49">czbiohub-sf/grassp#49</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/ivowang/QRec/pull/1" target="_blank" rel="noopener">QRec</a></h3>
+      <p class="venue">linprog objective sign: inscribed rectangle corners no longer swapped</p>
+      <span class="status">Opened Dec 11, 2026</span> <a class="repo-link" href="https://github.com/ivowang/QRec/pull/1" target="_blank" rel="noopener" aria-label="QRec pull request 1">ivowang/QRec#1</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/NeuroLIAA/pyxations/pull/83" target="_blank" rel="noopener">pyxations (NeuroLIAA, UBA)</a></h3>
+      <p class="venue">docs publish llms.txt (refs #81)</p>
+      <span class="status">Opened Dec 11, 2026</span> <a class="repo-link" href="https://github.com/NeuroLIAA/pyxations/pull/83" target="_blank" rel="noopener" aria-label="pyxations (NeuroLIAA, UBA) pull request 83">NeuroLIAA/pyxations#83</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/SharifAmit/RVGAN/pull/24" target="_blank" rel="noopener">RVGAN</a></h3>
+      <p class="venue">Training runs on TF 2.x tf.keras with unchanged losses (fixes #21)</p>
+      <span class="status">Opened Dec 10, 2026</span> <a class="repo-link" href="https://github.com/SharifAmit/RVGAN/pull/24" target="_blank" rel="noopener" aria-label="RVGAN pull request 24">SharifAmit/RVGAN#24</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/harvard-edge/cs249r_book/pull/2228" target="_blank" rel="noopener">cs249r_book (Harvard MLSysBook)</a></h3>
+      <p class="venue">mlsysim Trainium2 specs corrected to AWS Neuron figures</p>
+      <span class="status">Opened Dec 10, 2026</span> <a class="repo-link" href="https://github.com/harvard-edge/cs249r_book/pull/2228" target="_blank" rel="noopener" aria-label="cs249r_book (Harvard MLSysBook) pull request 2228">harvard-edge/cs249r_book#2228</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/IBM/AssetOpsBench/pull/759" target="_blank" rel="noopener">AssetOpsBench</a></h3>
+      <p class="venue">Vibration FFT/envelope amplitudes scaled by the window sum (Hann no longer halves them)</p>
+      <span class="status">Opened Dec 10, 2026</span> <a class="repo-link" href="https://github.com/IBM/AssetOpsBench/pull/759" target="_blank" rel="noopener" aria-label="AssetOpsBench pull request 759">IBM/AssetOpsBench#759</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/UWB-Biocomputing/Graphitti/pull/998" target="_blank" rel="noopener">Graphitti (UW Bothell)</a></h3>
+      <p class="venue">911 simulation picks the closest responder by miles, matching drive time</p>
+      <span class="status">Opened Dec 10, 2026</span> <a class="repo-link" href="https://github.com/UWB-Biocomputing/Graphitti/pull/998" target="_blank" rel="noopener" aria-label="Graphitti (UW Bothell) pull request 998">UWB-Biocomputing/Graphitti#998</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/HealthRex/SimEHR/pull/3" target="_blank" rel="noopener">SimEHR</a></h3>
+      <p class="venue">medication Modify form saves the frequency it shows</p>
+      <span class="status">Opened Dec 9, 2026</span> <a class="repo-link" href="https://github.com/HealthRex/SimEHR/pull/3" target="_blank" rel="noopener" aria-label="SimEHR pull request 3">HealthRex/SimEHR#3</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/MrGiovanni/R-Super/pull/10" target="_blank" rel="noopener">R-Super</a></h3>
+      <p class="venue">ball loss pseudo-mask uses the tumor volume from the report</p>
+      <span class="status">Opened Dec 9, 2026</span> <a class="repo-link" href="https://github.com/MrGiovanni/R-Super/pull/10" target="_blank" rel="noopener" aria-label="R-Super pull request 10">MrGiovanni/R-Super#10</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener">Easel (Zhejiang Univ.)</a></h3>
+      <p class="venue">Windows setup picks a Python with onnxruntime wheels (#223)</p>
+      <span class="status">Opened Dec 9, 2026</span> <a class="repo-link" href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener" aria-label="Easel (Zhejiang Univ.) pull request 230">ZJU-REAL/Easel#230</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/yifanfeng97/Hyper-Extract/pull/218" target="_blank" rel="noopener">Hyper-Extract (Tsinghua)</a></h3>
+      <p class="venue">Saved search index no longer goes stale after the data changes</p>
+      <span class="status">Opened Dec 9, 2026</span> <a class="repo-link" href="https://github.com/yifanfeng97/Hyper-Extract/pull/218" target="_blank" rel="noopener" aria-label="Hyper-Extract (Tsinghua) pull request 218">yifanfeng97/Hyper-Extract#218</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/Waller-Lab/EncodingInformation/pull/93" target="_blank" rel="noopener">EncodingInformation</a></h3>
@@ -215,12 +288,6 @@
       <h3><a href="https://github.com/liyuzhu1998/Autopsy-Virtual-Staining/pull/3" target="_blank" rel="noopener">Autopsy-Virtual-Staining</a></h3>
       <p class="venue">Fix bilinear_sampler so an identity theta returns the input (#1)</p>
       <span class="status">Opened Dec 7, 2026</span> <a class="repo-link" href="https://github.com/liyuzhu1998/Autopsy-Virtual-Staining/pull/3" target="_blank" rel="noopener" aria-label="Autopsy-Virtual-Staining pull request 3">liyuzhu1998/Autopsy-Virtual-Staining#3</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/TissueImageAnalytics/tiatoolbox/pull/1198" target="_blank" rel="noopener">tiatoolbox</a></h3>
-      <p class="venue">QuPath export keeps holes in segmented tissue regions</p>
-      <span class="status">Opened Dec 6, 2026</span> <a class="repo-link" href="https://github.com/TissueImageAnalytics/tiatoolbox/pull/1198" target="_blank" rel="noopener" aria-label="tiatoolbox pull request 1198">TissueImageAnalytics/tiatoolbox#1198</a>
     </div>
 
     <div class="pub">
@@ -287,12 +354,6 @@
       <h3><a href="https://github.com/scverse/PyDESeq2/pull/553" target="_blank" rel="noopener">PyDESeq2</a></h3>
       <p class="venue">In the <code>greater</code>, <code>less</code> and <code>lessAbs</code> tests, genes whose Wald statistic was clipped to 0 got a p-value of exactly 0.5. The p-value now comes from the unclipped statistic, as in DESeq2. In one small example, it changed from 0.5 to 0.9977, matching R's formula.</p>
       <span class="status">Opened Nov 27, 2026</span> <a class="repo-link" href="https://github.com/scverse/PyDESeq2/pull/553" target="_blank" rel="noopener" aria-label="PyDESeq2 pull request 553">scverse/PyDESeq2#553</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener">insitro redun</a></h3>
-      <p class="venue">Exceptions whose constructors need several arguments couldn't be loaded for a preview, so the console showed the error as "Unknown". The preview now retries without calling the constructor, and previews that already work are unchanged.</p>
-      <span class="status">Opened Nov 25, 2026</span> <a class="repo-link" href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener" aria-label="insitro redun pull request 139">insitro/redun#139</a>
     </div>
 
     <div class="pub">
