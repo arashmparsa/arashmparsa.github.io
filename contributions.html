@@ -38,9 +38,12 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 17 merged, 37 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 20 merged, 36 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/MrGiovanni/R-Super" target="_blank" rel="noopener"><span>R-Super</span></a>
+    <a class="proj-chip" href="https://github.com/allenai/reward-bench" target="_blank" rel="noopener"><img src="https://github.com/allenai.png?size=64" alt="" width="28" height="28" loading="lazy"><span>reward-bench</span></a>
     <a class="proj-chip" href="https://github.com/insitro/redun" target="_blank" rel="noopener"><img src="https://github.com/insitro.png?size=64" alt="" width="28" height="28" loading="lazy"><span>insitro redun</span></a>
+    <a class="proj-chip" href="https://github.com/fangq/mcx" target="_blank" rel="noopener"><span>mcx</span></a>
     <a class="proj-chip" href="https://github.com/EvoScientist/EvoScientist" target="_blank" rel="noopener"><img src="https://github.com/EvoScientist.png?size=64" alt="" width="28" height="28" loading="lazy"><span>EvoScientist</span></a>
     <a class="proj-chip" href="https://github.com/HealthRex/PhysicianBench" target="_blank" rel="noopener"><img src="https://github.com/HealthRex.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PhysicianBench</span></a>
     <a class="proj-chip" href="https://github.com/PtyLab/PtyLab.py" target="_blank" rel="noopener"><img src="https://github.com/PtyLab.png?size=64" alt="" width="28" height="28" loading="lazy"><span>PtyLab.py</span></a>
@@ -60,12 +63,30 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (17)</h2>
+    <h2 class="section-title">Merged (20)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/MrGiovanni/R-Super/pull/10" target="_blank" rel="noopener">R-Super</a></h3>
+      <p class="venue">ball loss pseudo-mask uses the tumor volume from the report</p>
+      <span class="status">Merged Dec 13, 2026</span> <a class="repo-link" href="https://github.com/MrGiovanni/R-Super/pull/10" target="_blank" rel="noopener" aria-label="R-Super pull request 10">MrGiovanni/R-Super#10</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/allenai/reward-bench/pull/303" target="_blank" rel="noopener">reward-bench</a></h3>
+      <p class="venue">RewardBench 2 Ties score reproduces published numbers again (gpt-4.1 0.854170)</p>
+      <span class="status">Merged Dec 13, 2026</span> <a class="repo-link" href="https://github.com/allenai/reward-bench/pull/303" target="_blank" rel="noopener" aria-label="reward-bench pull request 303">allenai/reward-bench#303</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener">insitro redun</a></h3>
       <p class="venue">In insitro's <a href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener">redun</a>, a workflow engine for data and bioinformatics pipelines, a custom exception whose <code>__init__</code> takes several arguments could not be unpickled, so the redun console showed the failed task's error as "Unknown". When that happens the preview now rebuilds the exception without calling its constructor, so the real error type, message and attributes are shown.</p>
       <span class="status">Merged Dec 12, 2026</span> <a class="repo-link" href="https://github.com/insitro/redun/pull/139" target="_blank" rel="noopener" aria-label="insitro redun pull request 139">insitro/redun#139</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/fangq/mcx/issues/285" target="_blank" rel="noopener">mcx</a></h3>
+      <p class="venue">Reported: pmcx diffusion functions truncate the source depth for integer positions</p>
+      <span class="status">Accepted</span> <a class="repo-link" href="https://github.com/fangq/mcx/issues/285" target="_blank" rel="noopener" aria-label="mcx issue 285">fangq/mcx#285</a>
     </div>
 
     <div class="pub">
@@ -167,8 +188,14 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (37)</h2>
+    <h2 class="section-title">Under review (36)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener">Scalene (UMass)</a></h3>
+      <p class="venue">Windows wheels for Python 3.11 (#1093)</p>
+      <span class="status">Opened Dec 12, 2026</span> <a class="repo-link" href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener" aria-label="Scalene (UMass) pull request 1165">plasma-umass/scalene#1165</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/czbiohub-sf/grassp/pull/49" target="_blank" rel="noopener">grassp</a></h3>
@@ -216,12 +243,6 @@
       <h3><a href="https://github.com/HealthRex/SimEHR/pull/3" target="_blank" rel="noopener">SimEHR</a></h3>
       <p class="venue">medication Modify form saves the frequency it shows</p>
       <span class="status">Opened Dec 9, 2026</span> <a class="repo-link" href="https://github.com/HealthRex/SimEHR/pull/3" target="_blank" rel="noopener" aria-label="SimEHR pull request 3">HealthRex/SimEHR#3</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/MrGiovanni/R-Super/pull/10" target="_blank" rel="noopener">R-Super</a></h3>
-      <p class="venue">ball loss pseudo-mask uses the tumor volume from the report</p>
-      <span class="status">Opened Dec 9, 2026</span> <a class="repo-link" href="https://github.com/MrGiovanni/R-Super/pull/10" target="_blank" rel="noopener" aria-label="R-Super pull request 10">MrGiovanni/R-Super#10</a>
     </div>
 
     <div class="pub">
@@ -300,12 +321,6 @@
       <h3><a href="https://github.com/Adibvafa/CodonTransformer/pull/45" target="_blank" rel="noopener">CodonTransformer</a></h3>
       <p class="venue">sequence-complexity metric no longer crashes on sequences over ~1,000 nt</p>
       <span class="status">Opened Dec 4, 2026</span> <a class="repo-link" href="https://github.com/Adibvafa/CodonTransformer/pull/45" target="_blank" rel="noopener" aria-label="CodonTransformer pull request 45">Adibvafa/CodonTransformer#45</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/allenai/reward-bench/pull/303" target="_blank" rel="noopener">reward-bench</a></h3>
-      <p class="venue">RewardBench 2 Ties score reproduces published numbers again (gpt-4.1 0.854170)</p>
-      <span class="status">Opened Dec 4, 2026</span> <a class="repo-link" href="https://github.com/allenai/reward-bench/pull/303" target="_blank" rel="noopener" aria-label="reward-bench pull request 303">allenai/reward-bench#303</a>
     </div>
 
     <div class="pub">
