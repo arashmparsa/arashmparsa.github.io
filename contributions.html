@@ -38,8 +38,9 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 20 merged, 36 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 21 merged, 37 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/plasma-umass/scalene" target="_blank" rel="noopener"><img src="https://github.com/plasma-umass.png?size=64" alt="" width="28" height="28" loading="lazy"><span>Scalene (UMass)</span></a>
     <a class="proj-chip" href="https://github.com/MrGiovanni/R-Super" target="_blank" rel="noopener"><span>R-Super</span></a>
     <a class="proj-chip" href="https://github.com/allenai/reward-bench" target="_blank" rel="noopener"><img src="https://github.com/allenai.png?size=64" alt="" width="28" height="28" loading="lazy"><span>reward-bench</span></a>
     <a class="proj-chip" href="https://github.com/insitro/redun" target="_blank" rel="noopener"><img src="https://github.com/insitro.png?size=64" alt="" width="28" height="28" loading="lazy"><span>insitro redun</span></a>
@@ -63,17 +64,24 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (20)</h2>
+    <h2 class="section-title">Merged (21)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener">Scalene (UMass)</a></h3>
+      <p class="venue">In UMass's <a href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener">Scalene</a>, a CPU, GPU and memory profiler for Python, the release workflow skipped Windows builds for Python 3.11, so PyPI had no wheel for it. pip then built from source, which needs MSVC and CMake for the memory-profiling library and otherwise installs without it, so memory profiling was silently missing. Windows wheels for Python 3.11 are now built.
+</p>
+      <span class="status">Merged Dec 14, 2026</span> <a class="repo-link" href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener" aria-label="Scalene (UMass) pull request 1165">plasma-umass/scalene#1165</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/MrGiovanni/R-Super/pull/10" target="_blank" rel="noopener">R-Super</a></h3>
-      <p class="venue">ball loss pseudo-mask uses the tumor volume from the report</p>
+      <p class="venue">In Johns Hopkins' <a href="https://github.com/MrGiovanni/R-Super/pull/10" target="_blank" rel="noopener">R-Super</a>, which turns radiology reports into per-voxel supervision for tumor segmentation (MICCAI 2025 best paper runner-up), the ball loss should fill its pseudo-mask with the N voxels given by the tumor volume in the report. An inverted check used the whole ball whenever the tumor was smaller than it, so an elongated 30 x 15 mm tumor got 15,514 voxels instead of 5,301. The report's volume is now used, and N is capped only when it exceeds the ball.</p>
       <span class="status">Merged Dec 13, 2026</span> <a class="repo-link" href="https://github.com/MrGiovanni/R-Super/pull/10" target="_blank" rel="noopener" aria-label="R-Super pull request 10">MrGiovanni/R-Super#10</a>
     </div>
 
     <div class="pub">
       <h3><a href="https://github.com/allenai/reward-bench/pull/303" target="_blank" rel="noopener">reward-bench</a></h3>
-      <p class="venue">RewardBench 2 Ties score reproduces published numbers again (gpt-4.1 0.854170)</p>
+      <p class="venue">In AI2's <a href="https://github.com/allenai/reward-bench/pull/303" target="_blank" rel="noopener">RewardBench</a>, a benchmark for the reward models used to train LLMs, a refactor changed the RewardBench 2 Ties score: prompts whose correct answers all got the same rating now divided by zero in the tie-break term instead of being skipped. With integer judge ratings that was 35 of 51 tied prompts for gpt-4.1, whose score moved from the published 0.854170 to 0.860947. Those prompts are skipped again, and the published number is reproduced.</p>
       <span class="status">Merged Dec 13, 2026</span> <a class="repo-link" href="https://github.com/allenai/reward-bench/pull/303" target="_blank" rel="noopener" aria-label="reward-bench pull request 303">allenai/reward-bench#303</a>
     </div>
 
@@ -85,7 +93,7 @@
 
     <div class="pub">
       <h3><a href="https://github.com/fangq/mcx/issues/285" target="_blank" rel="noopener">mcx</a></h3>
-      <p class="venue">Reported: pmcx diffusion functions truncate the source depth for integer positions</p>
+      <p class="venue">In <a href="https://github.com/fangq/mcx/issues/285" target="_blank" rel="noopener">MCX</a>, Qianqian Fang's GPU Monte Carlo simulator of light transport in tissue, the Python diffusion-theory helpers shifted the source depth inside the caller's array, so integer positions such as <code>[0, 0, 0]</code> truncated it. <code>cwdiffusion</code> and <code>cwfluencediffusion</code> came out 32% low and <code>cwfluxdiffusion</code> 11% high, which also put the validation demo's diffusion curves up to 31% low. I reported it with a reproduction and a test, and the maintainer fixed all three in <a href="https://github.com/fangq/mcx/commit/47e2d67" target="_blank" rel="noopener">47e2d67</a>.</p>
       <span class="status">Accepted</span> <a class="repo-link" href="https://github.com/fangq/mcx/issues/285" target="_blank" rel="noopener" aria-label="mcx issue 285">fangq/mcx#285</a>
     </div>
 
@@ -97,8 +105,7 @@
 
     <div class="pub">
       <h3><a href="https://github.com/HealthRex/PhysicianBench/issues/7" target="_blank" rel="noopener">PhysicianBench</a></h3>
-      <p class="venue">In Stanford HealthRex's <a href="https://github.com/HealthRex/PhysicianBench/issues/7" target="_blank" rel="noopener">PhysicianBench</a>, a benchmark that grades LLM agents on physician tasks in an EHR, the medication-frequency check matched patterns anywhere in the order text, so a checkpoint asking for a once-daily dose also accepted "twice daily" and "three times daily". I showed this with the real validator alongside another user's report of the opposite case, and the maintainers fixed both directions in <a href="https://github.com/HealthRex/PhysicianBench/commit/58e5bd2" target="_blank" rel="noopener">58e5bd2</a>.
-</p>
+      <p class="venue">In Stanford HealthRex's <a href="https://github.com/HealthRex/PhysicianBench/issues/7" target="_blank" rel="noopener">PhysicianBench</a>, a benchmark that grades LLM agents on physician tasks in an EHR, the medication-frequency check matched patterns anywhere in the order text, so a checkpoint asking for a once-daily dose also accepted "twice daily" and "three times daily". I showed this with the real validator alongside another user's report of the opposite case, and the maintainers fixed both directions in <a href="https://github.com/HealthRex/PhysicianBench/commit/58e5bd2" target="_blank" rel="noopener">58e5bd2</a>.</p>
       <span class="status">Accepted</span> <a class="repo-link" href="https://github.com/HealthRex/PhysicianBench/issues/7" target="_blank" rel="noopener" aria-label="PhysicianBench issue 7">HealthRex/PhysicianBench#7</a>
     </div>
 
@@ -188,13 +195,19 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (36)</h2>
+    <h2 class="section-title">Under review (37)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
 
     <div class="pub">
-      <h3><a href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener">Scalene (UMass)</a></h3>
-      <p class="venue">Windows wheels for Python 3.11 (#1093)</p>
-      <span class="status">Opened Dec 12, 2026</span> <a class="repo-link" href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener" aria-label="Scalene (UMass) pull request 1165">plasma-umass/scalene#1165</a>
+      <h3><a href="https://github.com/oakestra/oakestra/pull/683" target="_blank" rel="noopener">oakestra (TU Munich)</a></h3>
+      <p class="venue">API errors return their message again (#621)</p>
+      <span class="status">Opened Dec 14, 2026</span> <a class="repo-link" href="https://github.com/oakestra/oakestra/pull/683" target="_blank" rel="noopener" aria-label="oakestra (TU Munich) pull request 683">oakestra/oakestra#683</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/UofUEpiBio/epiworldR/pull/242" target="_blank" rel="noopener">epiworldR (Utah)</a></h3>
+      <p class="venue">Models with an R global event are garbage collected again (#217)</p>
+      <span class="status">Opened Dec 13, 2026</span> <a class="repo-link" href="https://github.com/UofUEpiBio/epiworldR/pull/242" target="_blank" rel="noopener" aria-label="epiworldR (Utah) pull request 242">UofUEpiBio/epiworldR#242</a>
     </div>
 
     <div class="pub">
