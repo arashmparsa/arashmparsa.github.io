@@ -38,8 +38,10 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 21 merged, 37 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 23 merged, 39 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/MLCIL/scikit-fingerprints" target="_blank" rel="noopener"><img src="https://github.com/MLCIL.png?size=64" alt="" width="28" height="28" loading="lazy"><span>scikit-fingerprints</span></a>
+    <a class="proj-chip" href="https://github.com/scverse/cellrank" target="_blank" rel="noopener"><img src="https://github.com/scverse.png?size=64" alt="" width="28" height="28" loading="lazy"><span>CellRank</span></a>
     <a class="proj-chip" href="https://github.com/plasma-umass/scalene" target="_blank" rel="noopener"><img src="https://github.com/plasma-umass.png?size=64" alt="" width="28" height="28" loading="lazy"><span>Scalene (UMass)</span></a>
     <a class="proj-chip" href="https://github.com/MrGiovanni/R-Super" target="_blank" rel="noopener"><span>R-Super</span></a>
     <a class="proj-chip" href="https://github.com/allenai/reward-bench" target="_blank" rel="noopener"><img src="https://github.com/allenai.png?size=64" alt="" width="28" height="28" loading="lazy"><span>reward-bench</span></a>
@@ -64,12 +66,24 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (21)</h2>
+    <h2 class="section-title">Merged (23)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener">scikit-fingerprints</a></h3>
+      <p class="venue">In <a href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener">scikit-fingerprints</a>, a library of molecular fingerprints for chemoinformatics, the Hotelling T² check for whether a molecule is inside a model's applicability domain took its cutoff from the lower tail of the F distribution instead of the upper. At the default alpha of 0.1, only 9.7% of in-distribution samples counted as in domain, so filtering a screening library would discard most compounds the model handles well. With the upper quantile 89.1% do, and a new test checks that the rejection rate on same-distribution data stays close to alpha.
+</p>
+      <span class="status">Merged Dec 20, 2026</span> <a class="repo-link" href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener" aria-label="scikit-fingerprints pull request 717">MLCIL/scikit-fingerprints#717</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/scverse/cellrank/pull/1400" target="_blank" rel="noopener">CellRank</a></h3>
+      <p class="venue">In scverse's <a href="https://github.com/scverse/cellrank/pull/1400" target="_blank" rel="noopener">CellRank</a>, which estimates cell fates from single-cell data, the KL-divergence priming degree computed <code>0 * log2(0)</code> as NaN whenever a fate probability was exactly 0, and such a cell was given a divergence of 1 instead of its real value. Terminal cells always have probabilities of exactly 0 and 1, so all of them were affected, and the min-max scaling that follows shifted the other cells too. In a 600-cell simulation with three branches, every terminal cell scored 0.638; they now score 1.000, 0.699 and 0.511, matching SciPy.</p>
+      <span class="status">Merged Dec 17, 2026</span> <a class="repo-link" href="https://github.com/scverse/cellrank/pull/1400" target="_blank" rel="noopener" aria-label="CellRank pull request 1400">scverse/cellrank#1400</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener">Scalene (UMass)</a></h3>
-      <p class="venue">In UMass's <a href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener">Scalene</a>, a CPU, GPU and memory profiler for Python, the release workflow skipped Windows builds for Python 3.11, so PyPI had no wheel for it. pip then built from source, which needs MSVC and CMake for the memory-profiling library and otherwise installs without it, so memory profiling was silently missing. Windows wheels for Python 3.11 are now built.
-</p>
+      <p class="venue">In UMass's <a href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener">Scalene</a>, a CPU, GPU and memory profiler for Python, the release workflow skipped Windows builds for Python 3.11, so PyPI had no wheel for it. pip then built from source, which needs MSVC and CMake for the memory-profiling library and otherwise installs without it, so memory profiling was silently missing. Windows wheels for Python 3.11 are now built.</p>
       <span class="status">Merged Dec 14, 2026</span> <a class="repo-link" href="https://github.com/plasma-umass/scalene/pull/1165" target="_blank" rel="noopener" aria-label="Scalene (UMass) pull request 1165">plasma-umass/scalene#1165</a>
     </div>
 
@@ -195,8 +209,38 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (37)</h2>
+    <h2 class="section-title">Under review (39)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
+
+    <div class="pub">
+      <h3><a href="https://github.com/mims-harvard/ToolUniverse/pull/1254" target="_blank" rel="noopener">ToolUniverse</a></h3>
+      <p class="venue">AE severity test runs on standard SDTM text severities</p>
+      <span class="status">Opened Dec 18, 2026</span> <a class="repo-link" href="https://github.com/mims-harvard/ToolUniverse/pull/1254" target="_blank" rel="noopener" aria-label="ToolUniverse pull request 1254">mims-harvard/ToolUniverse#1254</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/NeuroTechX/EEG-ExPy/pull/353" target="_blank" rel="noopener">EEG-ExPy (NeuroTechX)</a></h3>
+      <p class="venue">venv install steps pull the extras the test cell needs; cell matches the current API (#339)</p>
+      <span class="status">Opened Dec 18, 2026</span> <a class="repo-link" href="https://github.com/NeuroTechX/EEG-ExPy/pull/353" target="_blank" rel="noopener" aria-label="EEG-ExPy (NeuroTechX) pull request 353">NeuroTechX/EEG-ExPy#353</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/allenai/olmo-eval/pull/651" target="_blank" rel="noopener">OLMo eval (Ai2)</a></h3>
+      <p class="venue">NaN logprob rejections recorded once with the reason instead of retried 4x</p>
+      <span class="status">Opened Dec 17, 2026</span> <a class="repo-link" href="https://github.com/allenai/olmo-eval/pull/651" target="_blank" rel="noopener" aria-label="OLMo eval (Ai2) pull request 651">allenai/olmo-eval#651</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/hannesill/m4/pull/73" target="_blank" rel="noopener">M4</a></h3>
+      <p class="venue">one blank key cell no longer zeroes an M4Bench run</p>
+      <span class="status">Opened Dec 17, 2026</span> <a class="repo-link" href="https://github.com/hannesill/m4/pull/73" target="_blank" rel="noopener" aria-label="M4 pull request 73">hannesill/m4#73</a>
+    </div>
+
+    <div class="pub">
+      <h3><a href="https://github.com/LibEMG/libemg/pull/151" target="_blank" rel="noopener">LibEMG (UNB EMG toolkit)</a></h3>
+      <p class="venue">Every import libemg loaded torch through two discrete models, and failed outright when the optional torch extra was not installed. Those models now load on first use, so import libemg works without torch.</p>
+      <span class="status">Opened Dec 15, 2026</span> <a class="repo-link" href="https://github.com/LibEMG/libemg/pull/151" target="_blank" rel="noopener" aria-label="LibEMG (UNB EMG toolkit) pull request 151">LibEMG/libemg#151</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/oakestra/oakestra/pull/683" target="_blank" rel="noopener">oakestra (TU Munich)</a></h3>
@@ -232,12 +276,6 @@
       <h3><a href="https://github.com/SharifAmit/RVGAN/pull/24" target="_blank" rel="noopener">RVGAN</a></h3>
       <p class="venue">Training runs on TF 2.x tf.keras with unchanged losses (fixes #21)</p>
       <span class="status">Opened Dec 10, 2026</span> <a class="repo-link" href="https://github.com/SharifAmit/RVGAN/pull/24" target="_blank" rel="noopener" aria-label="RVGAN pull request 24">SharifAmit/RVGAN#24</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/harvard-edge/cs249r_book/pull/2228" target="_blank" rel="noopener">cs249r_book (Harvard MLSysBook)</a></h3>
-      <p class="venue">mlsysim Trainium2 specs corrected to AWS Neuron figures</p>
-      <span class="status">Opened Dec 10, 2026</span> <a class="repo-link" href="https://github.com/harvard-edge/cs249r_book/pull/2228" target="_blank" rel="noopener" aria-label="cs249r_book (Harvard MLSysBook) pull request 2228">harvard-edge/cs249r_book#2228</a>
     </div>
 
     <div class="pub">
@@ -286,12 +324,6 @@
       <h3><a href="https://github.com/FlorentinCDX/Beckmann-Transport-Models/pull/1" target="_blank" rel="noopener">Beckmann Transport Models</a></h3>
       <p class="venue">integrate() snapshots cover the full trajectory</p>
       <span class="status">Opened Dec 8, 2026</span> <a class="repo-link" href="https://github.com/FlorentinCDX/Beckmann-Transport-Models/pull/1" target="_blank" rel="noopener" aria-label="Beckmann Transport Models pull request 1">FlorentinCDX/Beckmann-Transport-Models#1</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/scverse/cellrank/pull/1400" target="_blank" rel="noopener">CellRank</a></h3>
-      <p class="venue">KL priming degree is correct for cells with zero fate probabilities (all terminal cells)</p>
-      <span class="status">Opened Dec 8, 2026</span> <a class="repo-link" href="https://github.com/scverse/cellrank/pull/1400" target="_blank" rel="noopener" aria-label="CellRank pull request 1400">scverse/cellrank#1400</a>
     </div>
 
     <div class="pub">
@@ -364,12 +396,6 @@
       <h3><a href="https://github.com/MiniMax-AI/MiniMax-Provider-Verifier/pull/100" target="_blank" rel="noopener">MiniMax-Provider-Verifier</a></h3>
       <p class="venue">The tool-call match rate could never go above 0.99. One labelled test case counted toward the total, but its tool-call decision was never scored. That case is now scored, so the rate can reach 1.00.</p>
       <span class="status">Opened Nov 30, 2026</span> <a class="repo-link" href="https://github.com/MiniMax-AI/MiniMax-Provider-Verifier/pull/100" target="_blank" rel="noopener" aria-label="MiniMax-Provider-Verifier pull request 100">MiniMax-AI/MiniMax-Provider-Verifier#100</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener">scikit-fingerprints</a></h3>
-      <p class="venue">The Hotelling T² check for whether a molecule is in a model's applicability domain used the wrong tail of the F distribution. At the default setting, only 9.7% of in-distribution samples counted as in domain. With the fix, 89.1% do.</p>
-      <span class="status">Opened Nov 28, 2026</span> <a class="repo-link" href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener" aria-label="scikit-fingerprints pull request 717">MLCIL/scikit-fingerprints#717</a>
     </div>
 
     <div class="pub">
