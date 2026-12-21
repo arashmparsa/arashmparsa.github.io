@@ -38,8 +38,9 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 23 merged, 39 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 24 merged, 38 under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
+    <a class="proj-chip" href="https://github.com/ZJU-REAL/Easel" target="_blank" rel="noopener"><img src="https://github.com/ZJU-REAL.png?size=64" alt="" width="28" height="28" loading="lazy"><span>Easel (Zhejiang Univ.)</span></a>
     <a class="proj-chip" href="https://github.com/MLCIL/scikit-fingerprints" target="_blank" rel="noopener"><img src="https://github.com/MLCIL.png?size=64" alt="" width="28" height="28" loading="lazy"><span>scikit-fingerprints</span></a>
     <a class="proj-chip" href="https://github.com/scverse/cellrank" target="_blank" rel="noopener"><img src="https://github.com/scverse.png?size=64" alt="" width="28" height="28" loading="lazy"><span>CellRank</span></a>
     <a class="proj-chip" href="https://github.com/plasma-umass/scalene" target="_blank" rel="noopener"><img src="https://github.com/plasma-umass.png?size=64" alt="" width="28" height="28" loading="lazy"><span>Scalene (UMass)</span></a>
@@ -66,12 +67,18 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (23)</h2>
+    <h2 class="section-title">Merged (24)</h2>
+
+    <div class="pub">
+      <h3><a href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener">Easel (Zhejiang Univ.)</a></h3>
+      <p class="venue">In Zhejiang University's <a href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener">Easel</a>, an open-source AI agent for creating and publishing social media content, the Windows installer built its environment with whatever Python was on PATH. On Python 3.15, which has no onnxruntime wheel, pip could not resolve the speech-recognition dependencies and setup failed. The installer now looks for Python 3.10 to 3.14, and otherwise says what to install.
+</p>
+      <span class="status">Merged Dec 20, 2026</span> <a class="repo-link" href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener" aria-label="Easel (Zhejiang Univ.) pull request 230">ZJU-REAL/Easel#230</a>
+    </div>
 
     <div class="pub">
       <h3><a href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener">scikit-fingerprints</a></h3>
-      <p class="venue">In <a href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener">scikit-fingerprints</a>, a library of molecular fingerprints for chemoinformatics, the Hotelling T² check for whether a molecule is inside a model's applicability domain took its cutoff from the lower tail of the F distribution instead of the upper. At the default alpha of 0.1, only 9.7% of in-distribution samples counted as in domain, so filtering a screening library would discard most compounds the model handles well. With the upper quantile 89.1% do, and a new test checks that the rejection rate on same-distribution data stays close to alpha.
-</p>
+      <p class="venue">In <a href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener">scikit-fingerprints</a>, a library of molecular fingerprints for chemoinformatics, the Hotelling T² check for whether a molecule is inside a model's applicability domain took its cutoff from the lower tail of the F distribution instead of the upper. At the default alpha of 0.1, only 9.7% of in-distribution samples counted as in domain, so filtering a screening library would discard most compounds the model handles well. With the upper quantile 89.1% do, and a new test checks that the rejection rate on same-distribution data stays close to alpha.</p>
       <span class="status">Merged Dec 20, 2026</span> <a class="repo-link" href="https://github.com/MLCIL/scikit-fingerprints/pull/717" target="_blank" rel="noopener" aria-label="scikit-fingerprints pull request 717">MLCIL/scikit-fingerprints#717</a>
     </div>
 
@@ -209,7 +216,7 @@
   </section>
 
   <section class="section" id="under-review">
-    <h2 class="section-title">Under review (39)</h2>
+    <h2 class="section-title">Under review (38)</h2>
     <p>These pull requests are open, and the maintainers haven't merged them yet.</p>
 
     <div class="pub">
@@ -294,12 +301,6 @@
       <h3><a href="https://github.com/HealthRex/SimEHR/pull/3" target="_blank" rel="noopener">SimEHR</a></h3>
       <p class="venue">medication Modify form saves the frequency it shows</p>
       <span class="status">Opened Dec 9, 2026</span> <a class="repo-link" href="https://github.com/HealthRex/SimEHR/pull/3" target="_blank" rel="noopener" aria-label="SimEHR pull request 3">HealthRex/SimEHR#3</a>
-    </div>
-
-    <div class="pub">
-      <h3><a href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener">Easel (Zhejiang Univ.)</a></h3>
-      <p class="venue">Windows setup picks a Python with onnxruntime wheels (#223)</p>
-      <span class="status">Opened Dec 9, 2026</span> <a class="repo-link" href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener" aria-label="Easel (Zhejiang Univ.) pull request 230">ZJU-REAL/Easel#230</a>
     </div>
 
     <div class="pub">
