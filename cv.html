@@ -199,17 +199,16 @@
   </section>
 
   <section class="section">
-    <h2 class="section-title">Open-Source Contributions <span class="section-sub">(11 merged pull requests in 10 research projects; <a href="contributions.html">details</a>)</span></h2>
+    <h2 class="section-title">Open-Source Contributions <span class="section-sub">(24 merged pull requests in 22 projects; <a href="contributions.html">details</a>)</span></h2>
     <ul class="certs">
+      <li><span class="who">Allen Institute for AI</span> — <a href="https://github.com/allenai/reward-bench/pull/303">RewardBench</a>: Ties score no longer divides by zero on tied prompts, so the published gpt-4.1 score is reproduced</li>
+      <li><span class="who">Johns Hopkins</span> — <a href="https://github.com/MrGiovanni/R-Super/pull/10">R-Super</a> (MICCAI 2025 best paper runner-up): ball loss now uses the tumor volume from the radiology report (5,301 voxels instead of 15,514 in a test case)</li>
+      <li><span class="who">scverse</span> — <a href="https://github.com/scverse/cellrank/pull/1400">CellRank</a>: KL priming degree is now correct for terminal cells and matches SciPy</li>
+      <li><span class="who">Stanford Hazy Research</span> — <a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48">intelligence-per-watt</a>: shuffled GPQA answer options, so always answering A scores 28.3% instead of 100%</li>
+      <li><span class="who">Harvard MIMS</span> — ToolUniverse (<a href="https://github.com/mims-harvard/ToolUniverse/pull/911">#911</a>, <a href="https://github.com/mims-harvard/ToolUniverse/pull/934">#934</a>, <a href="https://github.com/mims-harvard/ToolUniverse/pull/1254">#1254</a>): genetics index returns all 2,965 pages instead of 4 empty rows; sequence tools accept wrapped FASTA; adverse-event test reads standard SDTM files</li>
+      <li><span class="who">scikit-fingerprints</span> — <a href="https://github.com/MLCIL/scikit-fingerprints/pull/717">Hotelling T² applicability-domain check</a>: keeps 89.1% of in-distribution samples instead of 9.7%</li>
       <li><span class="who">Stanford MIMI</span> — <a href="https://github.com/StanfordMIMI/Glyph/pull/2">Glyph</a>: clinical reports and lab JSON now read as UTF-8, so Windows no longer garbles text before embedding</li>
-      <li><span class="who">Harvard MIMS</span> — ToolUniverse (<a href="https://github.com/mims-harvard/ToolUniverse/pull/911">#911</a>, <a href="https://github.com/mims-harvard/ToolUniverse/pull/934">#934</a>): genetics index returns all 2,965 pages instead of 4 empty rows; sequence tools accept wrapped FASTA and reject protein input</li>
-      <li><span class="who">Hazy Research</span> — <a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48">intelligence-per-watt</a>: shuffled GPQA answer options, so always answering A scores 28.3% instead of 100%</li>
-      <li><span class="who">MultiQC</span> — <a href="https://github.com/MultiQC/MultiQC/pull/3767">ngsderive module</a>: reads v4 percentages correctly (no more 100× values) and no longer crashes on v4 strandedness files</li>
       <li><span class="who">ASU ScopeX</span> — <a href="https://github.com/ScopeX-ASU/SimPhony/pull/4">SimPhony</a>: fixed a 10× latency error in a photonic AI-accelerator simulator, with a test</li>
-      <li><span class="who">NTU</span> — <a href="https://github.com/ForeverBlue816/PhysioWave/pull/4">PhysioWave</a> (NeurIPS 2025): declared Python 3.10+, so 3.9 installs fail with a clear message</li>
-      <li><span class="who">imodels</span> (JOSS) — <a href="https://github.com/csinva/imodels/pull/340">fresh installs import again</a> after an undeclared dependency was dropped upstream, with a regression test</li>
-      <li><span class="who">mm_torch</span> — <a href="https://github.com/hahnec/mm_torch/pull/1">per-pixel retarder fix</a>: Mueller matrices now reconstruct to 1e-15</li>
-      <li><span class="who">PrismQuant</span> — <a href="https://github.com/ForeverBlue816/PrismQuant/pull/6">GPTQ quantization</a> no longer crashes on CPU-only machines; <span class="who">PCBRouteAgent</span> — <a href="https://github.com/chip-ai-agent/PCBRouteAgent/pull/5">env loader</a> drops inline comments that broke the Anthropic effort setting</li>
     </ul>
   </section>
 

@@ -38,7 +38,7 @@
   <div class="page-head fade d1">
     <p class="eyebrow">Open source</p>
     <h1>Open-source contributions</h1>
-    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 26 merged, 36 under review.</p>
+    <p>Fixes and improvements to open-source code, mostly for research: what was wrong, why it matters and what changed. 24 pull requests merged, 2 bug reports fixed by the maintainers, 36 pull requests under review.</p>
   <div class="proj-row fade d1" aria-label="Projects with merged contributions">
     <a class="proj-chip" href="https://github.com/MiniMax-AI/MiniMax-Provider-Verifier" target="_blank" rel="noopener"><img src="https://github.com/MiniMax-AI.png?size=64" alt="" width="28" height="28" loading="lazy"><span>MiniMax-Provider-Verifier</span></a>
     <a class="proj-chip" href="https://github.com/mims-harvard/ToolUniverse" target="_blank" rel="noopener"><img src="https://github.com/mims-harvard.png?size=64" alt="" width="28" height="28" loading="lazy"><span>ToolUniverse</span></a>
@@ -68,7 +68,7 @@
   </div>
 
   <section class="section" id="merged" style="border-top:none;">
-    <h2 class="section-title">Merged (26)</h2>
+    <h2 class="section-title">Merged and accepted (26)</h2>
 
     <div class="pub">
       <h3><a href="https://github.com/MiniMax-AI/MiniMax-Provider-Verifier/pull/100" target="_blank" rel="noopener">MiniMax-Provider-Verifier</a></h3>
@@ -78,14 +78,13 @@
 
     <div class="pub">
       <h3><a href="https://github.com/mims-harvard/ToolUniverse/pull/1254" target="_blank" rel="noopener">ToolUniverse</a></h3>
-      <p class="venue">In Harvard's <a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a>, a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page. A <a href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener">second fix</a> made the sequence tools ignore line breaks: FASTA pasted from Ensembl or NCBI is wrapped, and a wrapped 30-nt DNA sequence with 60% GC was reported as a 2,713 Da protein with 56.25% GC. The GC-content tool also rejects protein input now, instead of reporting 8.71% "GC" for TP53. A <a href="https://github.com/mims-harvard/ToolUniverse/pull/1254" target="_blank" rel="noopener">third fix</a> lets the adverse-event severity test read standard SDTM clinical-trial files, where severity is written MILD, MODERATE or SEVERE: the script tried to turn those words straight into integers and failed. It now grades them 1 to 3.</p>
+      <p class="venue">A <a href="https://github.com/mims-harvard/ToolUniverse/pull/1254" target="_blank" rel="noopener">third ToolUniverse fix</a> lets the adverse-event severity test read standard SDTM clinical-trial files, where severity is written MILD, MODERATE or SEVERE: the script tried to turn those words straight into integers and failed. It now grades them 1 to 3.</p>
       <span class="status">Merged Dec 23, 2026</span> <a class="repo-link" href="https://github.com/mims-harvard/ToolUniverse/pull/1254" target="_blank" rel="noopener" aria-label="ToolUniverse pull request 1254">mims-harvard/ToolUniverse#1254</a>
     </div>
 
     <div class="pub">
       <h3><a href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener">Easel (Zhejiang Univ.)</a></h3>
-      <p class="venue">In Zhejiang University's <a href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener">Easel</a>, an open-source AI agent for creating and publishing social media content, the Windows installer built its environment with whatever Python was on PATH. On Python 3.15, which has no onnxruntime wheel, pip could not resolve the speech-recognition dependencies and setup failed. The installer now looks for Python 3.10 to 3.14, and otherwise says what to install.
-</p>
+      <p class="venue">In Zhejiang University's <a href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener">Easel</a>, an open-source AI agent for creating and publishing social media content, the Windows installer built its environment with whatever Python was on PATH. On Python 3.15, which has no onnxruntime wheel, pip could not resolve the speech-recognition dependencies and setup failed. The installer now looks for Python 3.10 to 3.14, and otherwise says what to install.</p>
       <span class="status">Merged Dec 20, 2026</span> <a class="repo-link" href="https://github.com/ZJU-REAL/Easel/pull/230" target="_blank" rel="noopener" aria-label="Easel (Zhejiang Univ.) pull request 230">ZJU-REAL/Easel#230</a>
     </div>
 
@@ -175,7 +174,7 @@
 
     <div class="pub">
       <h3><a href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener">ToolUniverse</a></h3>
-      <p class="venue">In Harvard's <a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a>, a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page. A <a href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener">second fix</a> made the sequence tools ignore line breaks: FASTA pasted from Ensembl or NCBI is wrapped, and a wrapped 30-nt DNA sequence with 60% GC was reported as a 2,713 Da protein with 56.25% GC. The GC-content tool also rejects protein input now, instead of reporting 8.71% "GC" for TP53. A <a href="https://github.com/mims-harvard/ToolUniverse/pull/1254" target="_blank" rel="noopener">third fix</a> lets the adverse-event severity test read standard SDTM clinical-trial files, where severity is written MILD, MODERATE or SEVERE: the script tried to turn those words straight into integers and failed. It now grades them 1 to 3.</p>
+      <p class="venue">A <a href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener">second ToolUniverse fix</a> made the sequence tools ignore line breaks: FASTA pasted from Ensembl or NCBI is wrapped, and a wrapped 30-nt DNA sequence with 60% GC was reported as a 2,713 Da protein with 56.25% GC. The GC-content tool also rejects protein input now, instead of reporting 8.71% "GC" for TP53.</p>
       <span class="status">Merged Dec 2, 2026</span> <a class="repo-link" href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener" aria-label="ToolUniverse pull request 934">mims-harvard/ToolUniverse#934</a>
     </div>
 
@@ -211,7 +210,7 @@
 
     <div class="pub">
       <h3><a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a></h3>
-      <p class="venue">In Harvard's <a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a>, a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page. A <a href="https://github.com/mims-harvard/ToolUniverse/pull/934" target="_blank" rel="noopener">second fix</a> made the sequence tools ignore line breaks: FASTA pasted from Ensembl or NCBI is wrapped, and a wrapped 30-nt DNA sequence with 60% GC was reported as a 2,713 Da protein with 56.25% GC. The GC-content tool also rejects protein input now, instead of reporting 8.71% "GC" for TP53. A <a href="https://github.com/mims-harvard/ToolUniverse/pull/1254" target="_blank" rel="noopener">third fix</a> lets the adverse-event severity test read standard SDTM clinical-trial files, where severity is written MILD, MODERATE or SEVERE: the script tried to turn those words straight into integers and failed. It now grades them 1 to 3.</p>
+      <p class="venue">In Harvard's <a href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener">ToolUniverse</a>, a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page.</p>
       <span class="status">Merged Nov 27, 2026</span> <a class="repo-link" href="https://github.com/mims-harvard/ToolUniverse/pull/911" target="_blank" rel="noopener" aria-label="ToolUniverse pull request 911">mims-harvard/ToolUniverse#911</a>
     </div>
 
